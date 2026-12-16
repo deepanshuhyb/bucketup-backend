@@ -36,11 +36,13 @@ pub fn meal_key(day: i32, slot: MealSlot) -> String {
 
 pub fn score_recipe(
     recipe: &CatalogRecipe,
+    catalog: &CatalogSnapshot,
     goal: MacroGoal,
     window_ingredients: &BTreeSet<Uuid>,
     recent_recipes: &BTreeSet<Uuid>,
     pantry_ids: &BTreeSet<Uuid>,
     carryover_ids: &BTreeSet<Uuid>,
+    plan_month: i32,
 ) -> f64 {
     let cost = recipe.estimated_cost_per_serving_minor.max(10.0);
     let goal_score = match goal {
@@ -98,7 +100,22 @@ pub fn score_recipe(
         .count();
     let carryover_bonus = (carryover_hits as f64) * 35.0;
 
-    goal_score + tag_fit + overlap_score + carryover_bonus + repeat_penalty
+    // Seasonal produce prioritization (M5)
+    let seasonal_hits = recipe
+        .ingredients
+        .iter()
+        .filter(|l| !l.is_optional)
+        .filter(|l| {
+            catalog
+                .ingredients
+                .get(&l.ingredient_id)
+                .map(|ing| ing.peak_seasons.contains(&plan_month))
+                .unwrap_or(false)
+        })
+        .count();
+    let seasonal_bonus = (seasonal_hits as f64) * 12.0;
+
+    goal_score + tag_fit + overlap_score + carryover_bonus + seasonal_bonus + repeat_penalty
 }
 
 #[allow(clippy::too_many_arguments)]
@@ -110,6 +127,7 @@ pub fn select_window_meals(
     locked_map: &BTreeMap<(i32, MealSlot), LockedMealDto>,
     excluded_for_slot: &BTreeMap<(i32, MealSlot), BTreeSet<Uuid>>,
     prior_recent: &mut BTreeSet<Uuid>,
+    plan_month: i32,
 ) -> Vec<MealAssignment> {
     let slots = slots_for_meals_per_day(req.meals_per_day);
     let has_fridge = req.appliances.contains(&Appliance::Fridge);
@@ -208,8 +226,8 @@ pub fn select_window_meals(
             let best = candidates.into_iter().max_by(|a, b| {
                 let mut recent_a = prior_recent.clone();
                 recent_a.extend(today_used.iter().copied());
-                let sa = score_recipe(a, req.goal, &window_ingredients, &recent_a, &pantry_ids, &carryover_ids);
-                let sb = score_recipe(b, req.goal, &window_ingredients, &recent_a, &pantry_ids, &carryover_ids);
+                let sa = score_recipe(a, catalog, req.goal, &window_ingredients, &recent_a, &pantry_ids, &carryover_ids, plan_month);
+                let sb = score_recipe(b, catalog, req.goal, &window_ingredients, &recent_a, &pantry_ids, &carryover_ids, plan_month);
                 sa.total_cmp(&sb).then_with(|| b.id.cmp(&a.id))
             });
 

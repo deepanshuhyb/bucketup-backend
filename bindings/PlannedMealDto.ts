@@ -3,4 +3,4 @@ import type { Appliance } from "./Appliance";
 import type { MealSlot } from "./MealSlot";
 import type { RecipeDetailDto } from "./RecipeDetailDto";
 
-export type PlannedMealDto = { meal_key: string, day: number, meal_slot: MealSlot, recipe_id: string, recipe_name: string, prep_time_mins: number, required_appliances: Array<Appliance>, servings: number, is_batch_cooked: boolean, is_batch_leftover: boolean, is_locked: boolean, kcal_per_serving: number, protein_g_per_serving: number, recipe_detail: RecipeDetailDto, };
+export type PlannedMealDto = { meal_key: string, day: number, meal_slot: MealSlot, recipe_id: string, recipe_name: string, prep_time_mins: number, required_appliances: Array<Appliance>, servings: number, is_batch_cooked: boolean, is_batch_leftover: boolean, is_locked: boolean, is_seasonal_highlight: boolean, kcal_per_serving: number, protein_g_per_serving: number, recipe_detail: RecipeDetailDto, };

@@ -1,4 +1,8 @@
-use std::{collections::BTreeMap, time::Duration};
+use std::{
+    collections::BTreeMap,
+    sync::Arc,
+    time::{Duration, Instant},
+};
 
 use axum::{
     extract::{Query, State},
@@ -8,6 +12,7 @@ use axum::{
 };
 use serde::Deserialize;
 use sqlx::PgPool;
+use tokio::sync::RwLock;
 use uuid::Uuid;
 
 use crate::{
@@ -25,6 +30,46 @@ use crate::{
 #[derive(Debug, Clone)]
 pub struct AppState {
     pub pool: PgPool,
+    pub catalog_cache: Arc<RwLock<BTreeMap<(Uuid, Uuid), (Instant, CatalogSnapshot)>>>,
+}
+
+impl AppState {
+    pub fn new(pool: PgPool) -> Self {
+        Self {
+            pool,
+            catalog_cache: Arc::new(RwLock::new(BTreeMap::new())),
+        }
+    }
+}
+
+async fn get_cached_snapshot(
+    state: &AppState,
+    region_id: Uuid,
+    store_id: Uuid,
+) -> Result<CatalogSnapshot, ApiError> {
+    const TTL: Duration = Duration::from_secs(300);
+    {
+        let guard = state.catalog_cache.read().await;
+        if let Some((fetched_at, snap)) = guard.get(&(region_id, store_id)) {
+            if fetched_at.elapsed() < TTL {
+                return Ok(snap.clone());
+            }
+        }
+    }
+
+    let loaded = db::load_region_catalog(&state.pool, region_id, store_id)
+        .await?
+        .ok_or_else(|| {
+            ApiError::NotFound(format!(
+                "Active region {} or store {} not found",
+                region_id, store_id
+            ))
+        })?;
+
+    let snapshot = CatalogSnapshot::from_loaded(loaded);
+    let mut guard = state.catalog_cache.write().await;
+    guard.insert((region_id, store_id), (Instant::now(), snapshot.clone()));
+    Ok(snapshot)
 }
 
 #[derive(Debug, Deserialize)]
@@ -163,16 +208,7 @@ async fn generate_plan(
     State(state): State<AppState>,
     Json(payload): Json<GeneratePlanRequest>,
 ) -> Result<Json<PlanResponse>, ApiError> {
-    let loaded = db::load_region_catalog(&state.pool, payload.region_id, payload.store_id)
-        .await?
-        .ok_or_else(|| {
-            ApiError::NotFound(format!(
-                "Active region {} or store {} not found",
-                payload.region_id, payload.store_id
-            ))
-        })?;
-
-    let snapshot = CatalogSnapshot::from_loaded(loaded);
+    let snapshot = get_cached_snapshot(&state, payload.region_id, payload.store_id).await?;
     let plan = solver::solve_plan(&snapshot, &payload)?;
     Ok(Json(plan))
 }
@@ -181,20 +217,12 @@ async fn swap_plan(
     State(state): State<AppState>,
     Json(payload): Json<SwapPlanRequest>,
 ) -> Result<Json<PlanResponse>, ApiError> {
-    let loaded = db::load_region_catalog(
-        &state.pool,
+    let snapshot = get_cached_snapshot(
+        &state,
         payload.constraints.region_id,
         payload.constraints.store_id,
     )
-    .await?
-    .ok_or_else(|| {
-        ApiError::NotFound(format!(
-            "Active region {} or store {} not found",
-            payload.constraints.region_id, payload.constraints.store_id
-        ))
-    })?;
-
-    let snapshot = CatalogSnapshot::from_loaded(loaded);
+    .await?;
     let plan = solver::swap_plan(&snapshot, &payload)?;
     Ok(Json(plan))
 }
@@ -203,20 +231,12 @@ async fn run_it_back(
     State(state): State<AppState>,
     Json(payload): Json<RunItBackRequest>,
 ) -> Result<Json<PlanResponse>, ApiError> {
-    let loaded = db::load_region_catalog(
-        &state.pool,
+    let snapshot = get_cached_snapshot(
+        &state,
         payload.constraints.region_id,
         payload.constraints.store_id,
     )
-    .await?
-    .ok_or_else(|| {
-        ApiError::NotFound(format!(
-            "Active region {} or store {} not found",
-            payload.constraints.region_id, payload.constraints.store_id
-        ))
-    })?;
-
-    let snapshot = CatalogSnapshot::from_loaded(loaded);
+    .await?;
     let plan = solver::run_it_back_plan(&snapshot, &payload)?;
     Ok(Json(plan))
 }
@@ -225,20 +245,12 @@ async fn refresh_week(
     State(state): State<AppState>,
     Json(payload): Json<RefreshWeekRequest>,
 ) -> Result<Json<PlanResponse>, ApiError> {
-    let loaded = db::load_region_catalog(
-        &state.pool,
+    let snapshot = get_cached_snapshot(
+        &state,
         payload.constraints.region_id,
         payload.constraints.store_id,
     )
-    .await?
-    .ok_or_else(|| {
-        ApiError::NotFound(format!(
-            "Active region {} or store {} not found",
-            payload.constraints.region_id, payload.constraints.store_id
-        ))
-    })?;
-
-    let snapshot = CatalogSnapshot::from_loaded(loaded);
+    .await?;
     let plan = solver::refresh_week_plan(&snapshot, &payload)?;
     Ok(Json(plan))
 }

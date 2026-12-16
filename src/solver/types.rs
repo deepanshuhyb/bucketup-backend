@@ -25,6 +25,7 @@ pub struct CatalogIngredient {
     pub is_pantry_staple: bool,
     pub allergen_tags: BTreeSet<String>,
     pub diet_tags: BTreeSet<DietType>,
+    pub peak_seasons: BTreeSet<i32>,
     pub storage_type: StorageType,
     pub shelf_life_ambient_days: i32,
     pub shelf_life_fridge_days: i32,
@@ -180,6 +181,7 @@ fn convert_ingredient(row: IngredientRow) -> CatalogIngredient {
             .iter()
             .filter_map(|s| parse_diet_type(s))
             .collect(),
+        peak_seasons: row.peak_seasons.into_iter().collect(),
         storage_type: parse_storage_type(&row.storage_type),
         shelf_life_ambient_days: row.shelf_life_ambient_days,
         shelf_life_fridge_days: row.shelf_life_fridge_days,

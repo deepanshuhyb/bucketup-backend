@@ -45,6 +45,50 @@
       ]
     },
     {
+      "slug": "in_mh",
+      "country_code": "IN",
+      "sub_region": "Maharashtra (West India)",
+      "currency_code": "INR",
+      "display_unit_system": "metric",
+      "is_active": true,
+      "stores": [
+        {
+          "slug": "blinkit",
+          "name": "Blinkit",
+          "search_url_template": "https://blinkit.com/s/?q={query}",
+          "is_active": true
+        },
+        {
+          "slug": "reliance_mart",
+          "name": "Reliance Mart",
+          "search_url_template": "https://www.jiomart.com/search/{query}",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "slug": "in_ka",
+      "country_code": "IN",
+      "sub_region": "Karnataka (Bengaluru)",
+      "currency_code": "INR",
+      "display_unit_system": "metric",
+      "is_active": true,
+      "stores": [
+        {
+          "slug": "blinkit",
+          "name": "Blinkit",
+          "search_url_template": "https://blinkit.com/s/?q={query}",
+          "is_active": true
+        },
+        {
+          "slug": "reliance_mart",
+          "name": "Reliance Mart",
+          "search_url_template": "https://www.jiomart.com/search/{query}",
+          "is_active": true
+        }
+      ]
+    },
+    {
       "slug": "us_midwest",
       "country_code": "US",
       "sub_region": "Midwest (US Baseline)",
@@ -68,6 +112,106 @@
           "slug": "costco",
           "name": "Costco",
           "search_url_template": "https://www.costco.com/CatalogSearch?keyword={query}",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "slug": "us_west",
+      "country_code": "US",
+      "sub_region": "West Coast (US)",
+      "currency_code": "USD",
+      "display_unit_system": "us_customary",
+      "is_active": true,
+      "stores": [
+        {
+          "slug": "walmart",
+          "name": "Walmart",
+          "search_url_template": "https://www.walmart.com/search?q={query}",
+          "is_active": true
+        },
+        {
+          "slug": "aldi",
+          "name": "Aldi",
+          "search_url_template": "https://new.aldi.us/results?q={query}",
+          "is_active": true
+        },
+        {
+          "slug": "costco",
+          "name": "Costco",
+          "search_url_template": "https://www.costco.com/CatalogSearch?keyword={query}",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "slug": "eu_de",
+      "country_code": "DE",
+      "sub_region": "Germany (EU)",
+      "currency_code": "EUR",
+      "display_unit_system": "metric",
+      "is_active": true,
+      "stores": [
+        {
+          "slug": "aldi_de",
+          "name": "Aldi Süd / Nord",
+          "search_url_template": "https://www.aldi-sued.de/de/suche.html?query={query}",
+          "is_active": true
+        },
+        {
+          "slug": "lidl_de",
+          "name": "Lidl",
+          "search_url_template": "https://www.lidl.de/q/search?q={query}",
+          "is_active": true
+        },
+        {
+          "slug": "rewe",
+          "name": "REWE",
+          "search_url_template": "https://shop.rewe.de/productList?search={query}",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "slug": "eu_fr",
+      "country_code": "FR",
+      "sub_region": "France (EU)",
+      "currency_code": "EUR",
+      "display_unit_system": "metric",
+      "is_active": true,
+      "stores": [
+        {
+          "slug": "carrefour",
+          "name": "Carrefour",
+          "search_url_template": "https://www.carrefour.fr/s?q={query}",
+          "is_active": true
+        },
+        {
+          "slug": "lidl_fr",
+          "name": "Lidl",
+          "search_url_template": "https://www.lidl.fr/q/search?q={query}",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "slug": "eu_it",
+      "country_code": "IT",
+      "sub_region": "Italy (EU)",
+      "currency_code": "EUR",
+      "display_unit_system": "metric",
+      "is_active": true,
+      "stores": [
+        {
+          "slug": "esselunga",
+          "name": "Esselunga",
+          "search_url_template": "https://www.esselunga.it/ecommerce/nav/auth/supermercato/home.html?query={query}",
+          "is_active": true
+        },
+        {
+          "slug": "lidl_it",
+          "name": "Lidl",
+          "search_url_template": "https://www.lidl.it/q/search?q={query}",
           "is_active": true
         }
       ]

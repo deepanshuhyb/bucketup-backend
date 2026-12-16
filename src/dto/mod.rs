@@ -200,6 +200,8 @@ pub struct GeneratePlanRequest {
     pub locked_meals: Vec<LockedMealDto>,
     #[serde(default)]
     pub carryover_inventory: Vec<CarryoverItemDto>,
+    #[serde(default)]
+    pub plan_month: Option<i32>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize, TS)]
@@ -309,6 +311,7 @@ pub struct TripGroceryItemDto {
     pub line_total_minor_units: i32,
     pub is_bulk_staple: bool,
     pub carried_over_from_trip_1: bool,
+    pub is_in_season: bool,
     pub packs: Vec<SelectedPackDto>,
     pub storage_tip: Option<StorageTipDto>,
     pub store_search_url: String,
@@ -374,6 +377,7 @@ pub struct PlannedMealDto {
     pub is_batch_cooked: bool,
     pub is_batch_leftover: bool,
     pub is_locked: bool,
+    pub is_seasonal_highlight: bool,
     pub kcal_per_serving: i32,
     pub protein_g_per_serving: i32,
     pub recipe_detail: RecipeDetailDto,

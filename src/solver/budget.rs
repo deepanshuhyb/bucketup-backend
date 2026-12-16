@@ -17,8 +17,9 @@ pub fn optimize_for_budget(
     catalog: &CatalogSnapshot,
     req: &GeneratePlanRequest,
     price_overrides: &BTreeMap<Uuid, i32>,
+    plan_month: i32,
 ) -> (AggregationOutput, BudgetRealityCheckDto) {
-    let mut agg = aggregate_trips(windows, meals, catalog, req, price_overrides);
+    let mut agg = aggregate_trips(windows, meals, catalog, req, price_overrides, plan_month);
 
     if agg.total_cost_minor_units <= req.budget_minor_units {
         return (
@@ -86,7 +87,7 @@ pub fn optimize_for_budget(
                     meals[l_idx].recipe_id = cand.id;
                 }
 
-                let next_agg = aggregate_trips(windows, meals, catalog, req, price_overrides);
+                let next_agg = aggregate_trips(windows, meals, catalog, req, price_overrides, plan_month);
                 if next_agg.total_cost_minor_units < agg.total_cost_minor_units {
                     agg = next_agg;
                     improved = true;
@@ -131,6 +132,7 @@ pub fn optimize_for_budget(
         req,
         price_overrides,
         agg.total_cost_minor_units,
+        plan_month,
     );
 
     let reality = BudgetRealityCheckDto {
@@ -150,6 +152,7 @@ fn build_reality_check_suggestions(
     req: &GeneratePlanRequest,
     price_overrides: &BTreeMap<Uuid, i32>,
     current_total: i32,
+    plan_month: i32,
 ) -> Vec<SuggestedSwapDto> {
     let mut suggestions = Vec::new();
 
@@ -190,7 +193,7 @@ fn build_reality_check_suggestions(
             }
         }
         if changed {
-            let alt_agg = aggregate_trips(windows, &alt_meals, catalog, req, price_overrides);
+            let alt_agg = aggregate_trips(windows, &alt_meals, catalog, req, price_overrides, plan_month);
             let savings = current_total - alt_agg.total_cost_minor_units;
             if savings > 0 {
                 suggestions.push(SuggestedSwapDto {

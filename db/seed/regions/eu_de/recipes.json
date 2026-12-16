@@ -1,0 +1,3303 @@
+{
+  "recipes": [
+    {
+      "slug": "de_us_overnight_oats_berry",
+      "name": "Blueberry Chia Overnight Oats",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "balanced",
+        "weight_loss"
+      ],
+      "prep_time_mins": 10,
+      "required_appliances": [
+        "fridge"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Blueberry Chia Overnight Oats.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Blueberry Chia Overnight Oats until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "rolled_oats",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "almond_milk_unsweetened",
+          "quantity_base": 350,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chia_seeds",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "blueberries_frozen",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "maple_syrup",
+          "quantity_base": 15,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_pb_banana_toast",
+      "name": "Peanut Butter & Banana Toast",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_carb",
+        "balanced"
+      ],
+      "prep_time_mins": 8,
+      "required_appliances": [],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Peanut Butter & Banana Toast.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Peanut Butter & Banana Toast until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "whole_wheat_bread",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "peanut_butter",
+          "quantity_base": 45,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "bananas",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chia_seeds",
+          "quantity_base": 10,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_tofu_scramble_muffin",
+      "name": "Spinach Tofu Scramble & English Muffin",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Spinach Tofu Scramble & English Muffin.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Spinach Tofu Scramble & English Muffin until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "tofu_firm",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "english_muffins",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "baby_spinach",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_oat_walnut_porridge",
+      "name": "Cinnamon Walnut Oatmeal",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_carb",
+        "balanced"
+      ],
+      "prep_time_mins": 10,
+      "required_appliances": [
+        "microwave"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Cinnamon Walnut Oatmeal.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Cinnamon Walnut Oatmeal until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "rolled_oats",
+          "quantity_base": 110,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "soy_milk_unsweetened",
+          "quantity_base": 350,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "walnuts",
+          "quantity_base": 25,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "apples",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ground_cinnamon",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_greek_yogurt_granola",
+      "name": "Greek Yogurt & Berry Parfait",
+      "meal_slot": "breakfast",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 5,
+      "required_appliances": [
+        "fridge"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Greek Yogurt & Berry Parfait.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Greek Yogurt & Berry Parfait until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "greek_yogurt",
+          "quantity_base": 320,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "granola",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "strawberries",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "honey",
+          "quantity_base": 15,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_cottage_cheese_toast",
+      "name": "Cottage Cheese & Tomato Bagel",
+      "meal_slot": "breakfast",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 8,
+      "required_appliances": [],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Cottage Cheese & Tomato Bagel.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Cottage Cheese & Tomato Bagel until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "bagels_whole_wheat",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cottage_cheese",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 2,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_scrambled_eggs_toast",
+      "name": "Scrambled Eggs & Whole Wheat Toast",
+      "meal_slot": "breakfast",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 12,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Scrambled Eggs & Whole Wheat Toast.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Scrambled Eggs & Whole Wheat Toast until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 360
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_bread",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "baby_spinach",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "butter",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 2,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_egg_white_veggie_omelette",
+      "name": "Egg White & Mushroom Omelette",
+      "meal_slot": "breakfast",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Egg White & Mushroom Omelette.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Egg White & Mushroom Omelette until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "egg_whites_carton",
+          "quantity_base": 250,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mushrooms_cremini",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "bell_pepper_capsicum",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_breakfast_burrito_egg",
+      "name": "Black Bean & Egg Breakfast Burrito",
+      "meal_slot": "breakfast",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 18,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Black Bean & Egg Breakfast Burrito.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Black Bean & Egg Breakfast Burrito until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 540
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "tortilla_wraps",
+          "quantity_base": 130,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_black_beans",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salsa_jar",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cheddar_cheese",
+          "quantity_base": 40,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_avocado_egg_muffin",
+      "name": "Avocado & Fried Egg English Muffin",
+      "meal_slot": "breakfast",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 12,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Avocado & Fried Egg English Muffin.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Avocado & Fried Egg English Muffin until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 360
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "english_muffins",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "avocado",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chili_flakes",
+          "quantity_base": 2,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_turkey_egg_skillet",
+      "name": "Ground Turkey & Sweet Potato Hash",
+      "meal_slot": "breakfast",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Ground Turkey & Sweet Potato Hash.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Ground Turkey & Sweet Potato Hash until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "ground_turkey",
+          "quantity_base": 240,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sweet_potatoes",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "paprika",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_chicken_sausage_oats",
+      "name": "Savory Chicken & Egg Muffin Melt",
+      "meal_slot": "breakfast",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 18,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Savory Chicken & Egg Muffin Melt.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Savory Chicken & Egg Muffin Melt until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 540
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "chicken_breast",
+          "quantity_base": 180,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "english_muffins",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cheddar_cheese",
+          "quantity_base": 35,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_protein_banana_pancakes",
+      "name": "Oat & Egg Banana Pancakes",
+      "meal_slot": "breakfast",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Oat & Egg Banana Pancakes.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Oat & Egg Banana Pancakes until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "rolled_oats",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "bananas",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "baking_powder",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "butter",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "maple_syrup",
+          "quantity_base": 20,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_avocado_chickpea_toast",
+      "name": "Smashed Chickpea & Avocado Toast",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 10,
+      "required_appliances": [],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Smashed Chickpea & Avocado Toast.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Smashed Chickpea & Avocado Toast until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "whole_wheat_bread",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_chickpeas",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "avocado",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lemons",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chili_flakes",
+          "quantity_base": 2,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_black_bean_rice_bowl",
+      "name": "Bavarian Black Bean & Brown Rice Bowl",
+      "meal_slot": "lunch",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Southwest Black Bean & Brown Rice Bowl.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Southwest Black Bean & Brown Rice Bowl until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "canned_black_beans",
+          "quantity_base": 260,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "brown_rice",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sweet_corn_frozen",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salsa_jar",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "avocado",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chili_cumin_taco_spice",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_chickpea_quinoa_salad",
+      "name": "Mediterranean Chickpea Quinoa Bowl",
+      "meal_slot": "lunch",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 20,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Mediterranean Chickpea Quinoa Bowl.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Mediterranean Chickpea Quinoa Bowl until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 600
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "quinoa",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_chickpeas",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cucumber",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 18,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lemons",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_lentil_veggie_soup",
+      "name": "Hausgemacht Red Lentil & Kale Soup",
+      "meal_slot": "lunch",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Hearty Red Lentil & Kale Soup.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Hearty Red Lentil & Kale Soup until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "masoor_dal",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "kale",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "carrots",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "celery",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_diced_tomatoes",
+          "quantity_base": 200,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "vegetable_broth_carton",
+          "quantity_base": 400,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_edamame_tofu_stirfry",
+      "name": "Edamame & Tofu Brown Rice Stir-Fry",
+      "meal_slot": "lunch",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 22,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Edamame & Tofu Brown Rice Stir-Fry.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Edamame & Tofu Brown Rice Stir-Fry until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 660
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "tofu_firm",
+          "quantity_base": 200,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "edamame_frozen",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "brown_rice",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "broccoli",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "soy_sauce",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_hummus_veggie_wrap",
+      "name": "Hummus & Roasted Veggie Wrap",
+      "meal_slot": "lunch",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "balanced",
+        "weight_loss"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Hummus & Roasted Veggie Wrap.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Hummus & Roasted Veggie Wrap until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "tortilla_wraps",
+          "quantity_base": 130,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "hummus",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lettuce_romaine",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cucumber",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "bell_pepper_capsicum",
+          "quantity_base": 80,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_caprese_pasta",
+      "name": "Whole Wheat Pasta with Mozzarella & Spinach",
+      "meal_slot": "lunch",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 22,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Whole Wheat Pasta with Mozzarella & Spinach.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Whole Wheat Pasta with Mozzarella & Spinach until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 660
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "pasta_penne",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomato_sauce",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mozzarella_shredded",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "baby_spinach",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "italian_herb_seasoning",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_greek_pasta_salad",
+      "name": "Cottage Cheese & Veggie Pasta Bowl",
+      "meal_slot": "lunch",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 20,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Cottage Cheese & Veggie Pasta Bowl.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Cottage Cheese & Veggie Pasta Bowl until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 600
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "pasta_penne",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cottage_cheese",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomato_sauce",
+          "quantity_base": 180,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "zucchini",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "italian_herb_seasoning",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_egg_salad_wrap",
+      "name": "Classic Egg Salad Lettuce & Tortilla Wrap",
+      "meal_slot": "lunch",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Classic Egg Salad Lettuce & Tortilla Wrap.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Classic Egg Salad Lettuce & Tortilla Wrap until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tortilla_wraps",
+          "quantity_base": 130,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mayonnaise",
+          "quantity_base": 30,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "dijon_mustard",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "celery",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lettuce_romaine",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_tuna_white_bean_salad",
+      "name": "Tuna & Chickpea Lemon Salad",
+      "meal_slot": "lunch",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 10,
+      "required_appliances": [],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Tuna & Chickpea Lemon Salad.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Tuna & Chickpea Lemon Salad until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "canned_tuna",
+          "quantity_base": 240,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_chickpeas",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lettuce_romaine",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cucumber",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 18,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lemons",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 2,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_chicken_burrito_bowl",
+      "name": "Grilled Chicken Burrito Bowl",
+      "meal_slot": "lunch",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Grilled Chicken Burrito Bowl.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Grilled Chicken Burrito Bowl until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "chicken_breast",
+          "quantity_base": 300,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "brown_rice",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_black_beans",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salsa_jar",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lettuce_romaine",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chili_cumin_taco_spice",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_turkey_taco_skillet",
+      "name": "Ground Turkey Taco Skillet",
+      "meal_slot": "lunch",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 22,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Ground Turkey Taco Skillet.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Ground Turkey Taco Skillet until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 660
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "ground_turkey",
+          "quantity_base": 300,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_kidney_beans",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "bell_pepper_capsicum",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_diced_tomatoes",
+          "quantity_base": 200,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chili_cumin_taco_spice",
+          "quantity_base": 6,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_chicken_caesar_wrap",
+      "name": "Grilled Chicken Romaine Wrap",
+      "meal_slot": "lunch",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 18,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Grilled Chicken Romaine Wrap.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Grilled Chicken Romaine Wrap until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 540
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "chicken_breast",
+          "quantity_base": 260,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tortilla_wraps",
+          "quantity_base": 130,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lettuce_romaine",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "parmesan_grated",
+          "quantity_base": 30,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "greek_yogurt",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "dijon_mustard",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_beef_broccoli_rice",
+      "name": "Lean Beef & Broccoli Rice Bowl",
+      "meal_slot": "lunch",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Lean Beef & Broccoli Rice Bowl.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Lean Beef & Broccoli Rice Bowl until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "ground_beef_lean",
+          "quantity_base": 280,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "broccoli",
+          "quantity_base": 180,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "brown_rice",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "soy_sauce",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garlic",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ginger",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_salmon_quinoa_salad",
+      "name": "Pan-Seared Salmon & Quinoa Greens",
+      "meal_slot": "lunch",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 22,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Pan-Seared Salmon & Quinoa Greens.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Pan-Seared Salmon & Quinoa Greens until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 660
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "salmon_fillet",
+          "quantity_base": 280,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "quinoa",
+          "quantity_base": 130,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "baby_spinach",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cucumber",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lemons",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_three_bean_chili",
+      "name": "Hausgemacht Three-Bean Veggie Chili",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 35,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Hearty Three-Bean Veggie Chili.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Hearty Three-Bean Veggie Chili until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1050
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "canned_black_beans",
+          "quantity_base": 200,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_kidney_beans",
+          "quantity_base": 200,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_diced_tomatoes",
+          "quantity_base": 300,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "bell_pepper_capsicum",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chili_cumin_taco_spice",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_tofu_broccoli_sheetpan",
+      "name": "Crispy Oven Tofu & Sweet Potatoes",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 35,
+      "required_appliances": [
+        "oven"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Crispy Oven Tofu & Sweet Potatoes.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Crispy Oven Tofu & Sweet Potatoes until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1050
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "tofu_firm",
+          "quantity_base": 260,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sweet_potatoes",
+          "quantity_base": 280,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "broccoli",
+          "quantity_base": 180,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garlic_powder",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "paprika",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_chickpea_marinara_pasta",
+      "name": "Chickpea & Spinach Marinara Pasta",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 22,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Chickpea & Spinach Marinara Pasta.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Chickpea & Spinach Marinara Pasta until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 660
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "pasta_penne",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_chickpeas",
+          "quantity_base": 200,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomato_sauce",
+          "quantity_base": 240,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "baby_spinach",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "italian_herb_seasoning",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_quinoa_black_bean_tacos",
+      "name": "Black Bean & Quinoa Corn Tacos",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 22,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Black Bean & Quinoa Corn Tacos.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Black Bean & Quinoa Corn Tacos until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 660
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "corn_tortillas",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_black_beans",
+          "quantity_base": 200,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "quinoa",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salsa_jar",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "avocado",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chili_cumin_taco_spice",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_mushroom_spinach_pasta",
+      "name": "Garlic Mushroom & Spinach Penne",
+      "meal_slot": "dinner",
+      "diet_type": "veg",
+      "goal_tags": [
+        "balanced",
+        "high_carb"
+      ],
+      "prep_time_mins": 22,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Garlic Mushroom & Spinach Penne.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Garlic Mushroom & Spinach Penne until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 660
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "pasta_penne",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mushrooms_cremini",
+          "quantity_base": 180,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "baby_spinach",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "parmesan_grated",
+          "quantity_base": 40,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garlic",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_bean_cheese_quesadilla",
+      "name": "Black Bean & Cheddar Quesadilla",
+      "meal_slot": "dinner",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Black Bean & Cheddar Quesadilla.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Black Bean & Cheddar Quesadilla until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "tortilla_wraps",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_black_beans",
+          "quantity_base": 180,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cheddar_cheese",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salsa_jar",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sour_cream",
+          "quantity_base": 40,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 8,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_shakshuka_bagel",
+      "name": "Eggs Poached in Spiced Tomato Sauce",
+      "meal_slot": "dinner",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 22,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Eggs Poached in Spiced Tomato Sauce.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Eggs Poached in Spiced Tomato Sauce until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 660
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_diced_tomatoes",
+          "quantity_base": 300,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "bell_pepper_capsicum",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_bread",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "paprika",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_veggie_egg_fried_quinoa",
+      "name": "Egg & Edamame Fried Quinoa",
+      "meal_slot": "dinner",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 20,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Egg & Edamame Fried Quinoa.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Egg & Edamame Fried Quinoa until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 600
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "quinoa",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "edamame_frozen",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "carrots",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "soy_sauce",
+          "quantity_base": 18,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_baked_chicken_asparagus",
+      "name": "Sheet-Pan Lemon Chicken & Asparagus",
+      "meal_slot": "dinner",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "oven"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Sheet-Pan Lemon Chicken & Asparagus.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Sheet-Pan Lemon Chicken & Asparagus until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "chicken_breast",
+          "quantity_base": 340,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "asparagus",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "potatoes",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 18,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garlic_powder",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lemons",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_turkey_chili_classic",
+      "name": "High-Protein Turkey Bean Chili",
+      "meal_slot": "dinner",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 35,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for High-Protein Turkey Bean Chili.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook High-Protein Turkey Bean Chili until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1050
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "ground_turkey",
+          "quantity_base": 320,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_kidney_beans",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_diced_tomatoes",
+          "quantity_base": 300,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chili_cumin_taco_spice",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_pork_chop_sweet_potato",
+      "name": "Pan-Seared Pork Chops & Green Beans",
+      "meal_slot": "dinner",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Pan-Seared Pork Chops & Green Beans.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Pan-Seared Pork Chops & Green Beans until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "pork_loin_chop",
+          "quantity_base": 320,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_beans",
+          "quantity_base": 200,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sweet_potatoes",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garlic_powder",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_beef_taco_bowls",
+      "name": "Ground Beef & Corn Tortilla Bowls",
+      "meal_slot": "dinner",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Ground Beef & Corn Tortilla Bowls.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Ground Beef & Corn Tortilla Bowls until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "ground_beef_lean",
+          "quantity_base": 300,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "corn_tortillas",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "canned_black_beans",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salsa_jar",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lettuce_romaine",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chili_cumin_taco_spice",
+          "quantity_base": 6,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_salmon_broccoli_oven",
+      "name": "Baked Garlic Salmon & Broccoli",
+      "meal_slot": "dinner",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "oven"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Baked Garlic Salmon & Broccoli.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Baked Garlic Salmon & Broccoli until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "salmon_fillet",
+          "quantity_base": 320,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "broccoli",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "brown_rice",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lemons",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garlic_powder",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_shrimp_garlic_pasta",
+      "name": "Garlic Herb Shrimp & Zucchini Pasta",
+      "meal_slot": "dinner",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 20,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Garlic Herb Shrimp & Zucchini Pasta.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Garlic Herb Shrimp & Zucchini Pasta until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 600
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "prawns_cleaned",
+          "quantity_base": 260,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "pasta_penne",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "zucchini",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "italian_herb_seasoning",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_apple_pb_bites",
+      "name": "Apple Slices & Peanut Butter",
+      "meal_slot": "snack",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "balanced",
+        "high_carb"
+      ],
+      "prep_time_mins": 5,
+      "required_appliances": [],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Apple Slices & Peanut Butter.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Apple Slices & Peanut Butter until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "apples",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "peanut_butter",
+          "quantity_base": 40,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_hummus_carrots_celery",
+      "name": "Hummus with Carrots & Celery",
+      "meal_slot": "snack",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "weight_loss",
+        "balanced"
+      ],
+      "prep_time_mins": 5,
+      "required_appliances": [
+        "fridge"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Hummus with Carrots & Celery.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Hummus with Carrots & Celery until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "hummus",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "carrots",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "celery",
+          "quantity_base": 100,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_roasted_chickpeas_snack",
+      "name": "Oven-Roasted Spiced Chickpeas",
+      "meal_slot": "snack",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "oven"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Oven-Roasted Spiced Chickpeas.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Oven-Roasted Spiced Chickpeas until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "canned_chickpeas",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "olive_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "paprika",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garlic_powder",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_trail_mix_almond",
+      "name": "Almond, Walnut & Raisin Mix",
+      "meal_slot": "snack",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_carb",
+        "balanced"
+      ],
+      "prep_time_mins": 2,
+      "required_appliances": [],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Almond, Walnut & Raisin Mix.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Almond, Walnut & Raisin Mix until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "almonds",
+          "quantity_base": 30,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "walnuts",
+          "quantity_base": 30,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "raisins",
+          "quantity_base": 30,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_edamame_sea_salt",
+      "name": "Steamed Edamame Pods",
+      "meal_slot": "snack",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 8,
+      "required_appliances": [
+        "microwave"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Steamed Edamame Pods.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Steamed Edamame Pods until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "edamame_frozen",
+          "quantity_base": 180,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 2,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_greek_yogurt_cinnamon",
+      "name": "Greek Yogurt & Sliced Banana",
+      "meal_slot": "snack",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 4,
+      "required_appliances": [
+        "fridge"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Greek Yogurt & Sliced Banana.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Greek Yogurt & Sliced Banana until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "greek_yogurt",
+          "quantity_base": 260,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "bananas",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ground_cinnamon",
+          "quantity_base": 2,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_cottage_cheese_berries",
+      "name": "Cottage Cheese & Strawberries",
+      "meal_slot": "snack",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 4,
+      "required_appliances": [
+        "fridge"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Cottage Cheese & Strawberries.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Cottage Cheese & Strawberries until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "cottage_cheese",
+          "quantity_base": 240,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "strawberries",
+          "quantity_base": 120,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_hard_boiled_eggs",
+      "name": "Hard-Boiled Eggs & Pepper",
+      "meal_slot": "snack",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 12,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Hard-Boiled Eggs & Pepper.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Hard-Boiled Eggs & Pepper until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 360
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 2,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_tuna_cucumber_bites",
+      "name": "Tuna & Cucumber Crisp Bites",
+      "meal_slot": "snack",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 6,
+      "required_appliances": [],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Tuna & Cucumber Crisp Bites.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Tuna & Cucumber Crisp Bites until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "canned_tuna",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cucumber",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "dijon_mustard",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 2,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "de_us_chicken_salad_celery",
+      "name": "Greek Yogurt Chicken Salad Boats",
+      "meal_slot": "snack",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 10,
+      "required_appliances": [
+        "fridge"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Greek Yogurt Chicken Salad Boats.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Greek Yogurt Chicken Salad Boats until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "chicken_breast",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "greek_yogurt",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "celery",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "dijon_mustard",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 2,
+          "is_optional": false
+        }
+      ]
+    }
+  ]
+}

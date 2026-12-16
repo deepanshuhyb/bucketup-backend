@@ -9,6 +9,7 @@ pub mod types;
 
 use std::collections::{BTreeMap, BTreeSet};
 
+use chrono::Datelike;
 use uuid::Uuid;
 
 use crate::{
@@ -245,6 +246,12 @@ pub fn swap_plan(
     )
 }
 
+fn resolve_plan_month(req: &GeneratePlanRequest) -> i32 {
+    req.plan_month
+        .filter(|m| (1..=12).contains(m))
+        .unwrap_or_else(|| chrono::Utc::now().month() as i32)
+}
+
 fn run_pipeline(
     catalog: &CatalogSnapshot,
     req: &GeneratePlanRequest,
@@ -253,6 +260,7 @@ fn run_pipeline(
     excluded_for_slot: &BTreeMap<(i32, MealSlot), BTreeSet<Uuid>>,
 ) -> Result<PlanResponse, ApiError> {
     let has_fridge = req.appliances.contains(&Appliance::Fridge);
+    let plan_month = resolve_plan_month(req);
     let windows = build_shopping_windows(req.days, has_fridge);
 
     let filter_res = filter_recipes(catalog, req);
@@ -276,6 +284,7 @@ fn run_pipeline(
             locked_map,
             excluded_for_slot,
             &mut prior_recent,
+            plan_month,
         );
         let sequenced = sequence_window_spoilage_first(w, selected, catalog, has_fridge);
         all_meals.extend(sequenced);
@@ -288,6 +297,7 @@ fn run_pipeline(
         catalog,
         req,
         price_overrides,
+        plan_month,
     );
 
     let mut warnings = Vec::new();
@@ -304,7 +314,7 @@ fn run_pipeline(
         catalog,
         agg.total_cost_minor_units,
     );
-    let days = build_day_schedules(&windows, &all_meals, catalog, req.people);
+    let days = build_day_schedules(&windows, &all_meals, catalog, req.people, plan_month);
 
     Ok(PlanResponse {
         currency_code: catalog.currency_code.clone(),
@@ -392,6 +402,7 @@ fn build_day_schedules(
     meals: &[MealAssignment],
     catalog: &CatalogSnapshot,
     people: i32,
+    plan_month: i32,
 ) -> Vec<DayMealScheduleDto> {
     let mut by_day: BTreeMap<i32, Vec<PlannedMealDto>> = BTreeMap::new();
 
@@ -423,6 +434,15 @@ fn build_day_schedules(
             })
             .collect();
 
+        let is_seasonal_highlight = rec.ingredients.iter().any(|line| {
+            !line.is_optional
+                && catalog
+                    .ingredients
+                    .get(&line.ingredient_id)
+                    .map(|ing| ing.peak_seasons.contains(&plan_month))
+                    .unwrap_or(false)
+        });
+
         let dto = PlannedMealDto {
             meal_key: meal_key(m.day, m.meal_slot),
             day: m.day,
@@ -435,6 +455,7 @@ fn build_day_schedules(
             is_batch_cooked: m.is_batch_cooked,
             is_batch_leftover: m.is_batch_leftover,
             is_locked: m.is_locked,
+            is_seasonal_highlight,
             kcal_per_serving: rec.kcal_per_serving.round() as i32,
             protein_g_per_serving: rec.protein_per_serving.round() as i32,
             recipe_detail: RecipeDetailDto {
@@ -509,6 +530,7 @@ mod tests {
             diet_tags: [DietType::Vegan, DietType::Veg, DietType::Eggetarian, DietType::NonVeg]
                 .into_iter()
                 .collect(),
+            peak_seasons: BTreeSet::new(),
             storage_type: storage,
             shelf_life_ambient_days: amb,
             shelf_life_fridge_days: fri,
@@ -693,6 +715,7 @@ mod tests {
             price_overrides: vec![],
             locked_meals: vec![],
             carryover_inventory: vec![],
+            plan_month: Some(1),
         }
     }
 
@@ -969,5 +992,20 @@ mod tests {
         .unwrap();
         assert_eq!(refreshed.days.len(), 7);
         assert_eq!(refreshed.rolling_summary.unwrap().active_week_number, 2);
+    }
+
+    #[test]
+    fn test_seasonal_produce_prioritization() {
+        let mut cat = sample_catalog();
+        // Spinach (id 2) peaks in Winter (month 1); Potatoes (id 5) peak in Summer (month 7)
+        cat.ingredients.get_mut(&uid(2)).unwrap().peak_seasons = [1].into_iter().collect();
+        cat.ingredients.get_mut(&uid(5)).unwrap().peak_seasons = [7].into_iter().collect();
+
+        let mut req_winter = base_request(3, true);
+        req_winter.plan_month = Some(1);
+        let plan_winter = solve_plan(&cat, &req_winter).unwrap();
+
+        let spinach_item = plan_winter.trips[0].items.iter().find(|i| i.ingredient_id == uid(2));
+        assert!(spinach_item.map(|i| i.is_in_season).unwrap_or(false));
     }
 }

@@ -29,6 +29,7 @@ pub fn aggregate_trips(
     catalog: &CatalogSnapshot,
     req: &GeneratePlanRequest,
     price_overrides: &BTreeMap<Uuid, i32>,
+    plan_month: i32,
 ) -> AggregationOutput {
     let pantry_ids: BTreeSet<Uuid> = req.pantry_ingredient_ids.iter().copied().collect();
     let has_fridge = req.appliances.contains(&Appliance::Fridge);
@@ -138,6 +139,7 @@ pub fn aggregate_trips(
             line_total_minor_units: cover.total_cost_minor_units,
             is_bulk_staple: true,
             carried_over_from_trip_1: false,
+            is_in_season: ing.peak_seasons.contains(&plan_month),
             packs: cover.packs,
             storage_tip: None,
             store_search_url: build_store_search_url(&catalog.search_url_template, &ing.canonical_name),
@@ -168,6 +170,7 @@ pub fn aggregate_trips(
                             line_total_minor_units: 0,
                             is_bulk_staple: true,
                             carried_over_from_trip_1: true,
+                            is_in_season: ing.peak_seasons.contains(&plan_month),
                             packs: Vec::new(),
                             storage_tip: None,
                             store_search_url: build_store_search_url(
@@ -214,6 +217,7 @@ pub fn aggregate_trips(
                 line_total_minor_units: cover.total_cost_minor_units,
                 is_bulk_staple: false,
                 carried_over_from_trip_1: false,
+                is_in_season: ing.peak_seasons.contains(&plan_month),
                 packs: cover.packs,
                 storage_tip,
                 store_search_url: build_store_search_url(

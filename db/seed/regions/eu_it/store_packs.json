@@ -1,0 +1,5620 @@
+{
+  "store_packs": [
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "all_purpose_flour",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "all_purpose_flour",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "almond_milk_unsweetened",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "almond_milk_unsweetened",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 642,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "almonds",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "almonds",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "apple_cider_vinegar",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "apple_cider_vinegar",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 642,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "apples",
+      "pack_label": "4 Count Bag",
+      "pack_quantity_base": 4,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "apples",
+      "pack_label": "8 Count Bag",
+      "pack_quantity_base": 8,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "asparagus",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "asparagus",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "avocado",
+      "pack_label": "4 Count Bag",
+      "pack_quantity_base": 4,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "avocado",
+      "pack_label": "8 Count Bag",
+      "pack_quantity_base": 8,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "baby_spinach",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "baby_spinach",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "bagels_whole_wheat",
+      "pack_label": "4 Count Bag",
+      "pack_quantity_base": 4,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "bagels_whole_wheat",
+      "pack_label": "8 Count Bag",
+      "pack_quantity_base": 8,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "baking_powder",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "baking_powder",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "bananas",
+      "pack_label": "4 Count Bag",
+      "pack_quantity_base": 4,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "bananas",
+      "pack_label": "8 Count Bag",
+      "pack_quantity_base": 8,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "basmati_rice",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "basmati_rice",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "bay_leaf",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "bay_leaf",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "beetroot",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "beetroot",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "bell_pepper_capsicum",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "bell_pepper_capsicum",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "besan",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "besan",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "biryani_masala",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "biryani_masala",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "black_pepper",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "black_pepper",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "blueberries_frozen",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "blueberries_frozen",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "bottle_gourd_lauki",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "bottle_gourd_lauki",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "broccoli",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "broccoli",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "brown_rice",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "brown_rice",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "butter",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "butter",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cabbage",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cabbage",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "canned_black_beans",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "canned_black_beans",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "canned_chickpeas",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "canned_chickpeas",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "canned_diced_tomatoes",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "canned_diced_tomatoes",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "canned_kidney_beans",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "canned_kidney_beans",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "canned_tuna",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "canned_tuna",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "carrots",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "carrots",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cashews",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cashews",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cauliflower",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cauliflower",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "celery",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "celery",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "chana_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "chana_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cheddar_cheese",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cheddar_cheese",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "chia_seeds",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "chia_seeds",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "chicken_breast",
+      "pack_label": "500g Tray",
+      "pack_quantity_base": 500,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "chicken_breast",
+      "pack_label": "1kg Family Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 848,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "chicken_broth_carton",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "chicken_broth_carton",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 642,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "chili_cumin_taco_spice",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "chili_cumin_taco_spice",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "chili_flakes",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "chili_flakes",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cinnamon_stick",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cinnamon_stick",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cloves",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cloves",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "coconut_grated_fresh",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "coconut_grated_fresh",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "coconut_milk_carton",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "coconut_milk_carton",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 642,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "coconut_oil",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "coconut_oil",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 642,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "coriander_leaves",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "coriander_leaves",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "coriander_powder",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "coriander_powder",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "corn_tortillas",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "corn_tortillas",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cornmeal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cornmeal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cottage_cheese",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cottage_cheese",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cucumber",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cucumber",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cumin_seeds",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "cumin_seeds",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "dijon_mustard",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "dijon_mustard",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "dry_red_chilies",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "dry_red_chilies",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "edamame_frozen",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "edamame_frozen",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "egg_whites_carton",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "egg_whites_carton",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 642,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "eggplant_brinjal",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "eggplant_brinjal",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "eggs",
+      "pack_label": "12 Count Carton",
+      "pack_quantity_base": 12,
+      "price_minor_units": 321,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "eggs",
+      "pack_label": "24 Count Pack",
+      "pack_quantity_base": 24,
+      "price_minor_units": 596,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "english_muffins",
+      "pack_label": "4 Count Bag",
+      "pack_quantity_base": 4,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "english_muffins",
+      "pack_label": "8 Count Bag",
+      "pack_quantity_base": 8,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "fennel_seeds",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "fennel_seeds",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "fenugreek_methi",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "fenugreek_methi",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "fenugreek_seeds",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "fenugreek_seeds",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "flax_seeds",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "flax_seeds",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "garam_masala",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "garam_masala",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "garlic",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "garlic",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "garlic_powder",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "garlic_powder",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "ghee",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "ghee",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 642,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "ginger",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "ginger",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "granola",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "granola",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "greek_yogurt",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "greek_yogurt",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "green_beans",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "green_beans",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "green_cardamom",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "green_cardamom",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "green_chili",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "green_chili",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "green_peas_frozen",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "green_peas_frozen",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "ground_beef_lean",
+      "pack_label": "500g Tray",
+      "pack_quantity_base": 500,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "ground_beef_lean",
+      "pack_label": "1kg Family Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 848,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "ground_cinnamon",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "ground_cinnamon",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "ground_turkey",
+      "pack_label": "500g Tray",
+      "pack_quantity_base": 500,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "ground_turkey",
+      "pack_label": "1kg Family Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 848,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "honey",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "honey",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "hot_sauce",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "hot_sauce",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 642,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "hummus",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "hummus",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "italian_herb_seasoning",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "italian_herb_seasoning",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "kabuli_chana",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "kabuli_chana",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "kala_chana",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "kala_chana",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "kale",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "kale",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "ketchup",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "ketchup",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "lemons",
+      "pack_label": "4 Count Bag",
+      "pack_quantity_base": 4,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "lemons",
+      "pack_label": "8 Count Bag",
+      "pack_quantity_base": 8,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "lettuce_romaine",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "lettuce_romaine",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mango_pickle",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mango_pickle",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "maple_syrup",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "maple_syrup",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 642,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "masoor_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "masoor_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mayonnaise",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mayonnaise",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "milk_uht",
+      "pack_label": "1L Carton",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": 90,
+      "opened_shelf_life_days": 5
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "milk_uht",
+      "pack_label": "2L Pack",
+      "pack_quantity_base": 2000,
+      "price_minor_units": 413,
+      "unopened_shelf_life_days": 90,
+      "opened_shelf_life_days": 5
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mint_leaves",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mint_leaves",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mixed_veggies_frozen",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mixed_veggies_frozen",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "moong_dal_yellow",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "moong_dal_yellow",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mozzarella_shredded",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mozzarella_shredded",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mushrooms",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mushrooms",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mushrooms_cremini",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mushrooms_cremini",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mustard_oil",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mustard_oil",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 642,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mustard_seeds",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "mustard_seeds",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "okra_bhindi",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "okra_bhindi",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "olive_oil",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "olive_oil",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 642,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "onion_powder",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "onion_powder",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "onions",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "onions",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "oranges",
+      "pack_label": "4 Count Bag",
+      "pack_quantity_base": 4,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "oranges",
+      "pack_label": "8 Count Bag",
+      "pack_quantity_base": 8,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "paneer",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "paneer",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "paprika",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "paprika",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "parmesan_grated",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "parmesan_grated",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "pasta_penne",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "pasta_penne",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "peanut_butter",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "peanut_butter",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "peanuts",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "peanuts",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "poha",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "poha",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "pork_loin_chop",
+      "pack_label": "500g Tray",
+      "pack_quantity_base": 500,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "pork_loin_chop",
+      "pack_label": "1kg Family Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 848,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "potatoes",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "potatoes",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "prawns_cleaned",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "prawns_cleaned",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "pumpkin_kaddu",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "pumpkin_kaddu",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "pumpkin_seeds",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "pumpkin_seeds",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "quinoa",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "quinoa",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "radish_mooli",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "radish_mooli",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "raisins",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "raisins",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "rajma",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "rajma",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "red_chili_powder",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "red_chili_powder",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "rolled_oats",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "rolled_oats",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "salmon_fillet",
+      "pack_label": "500g Tray",
+      "pack_quantity_base": 500,
+      "price_minor_units": 734,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "salmon_fillet",
+      "pack_label": "1kg Family Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 1358,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "salsa_jar",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "salsa_jar",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "salt",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "salt",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "sesame_seeds",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "sesame_seeds",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "sona_masoori_rice",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "sona_masoori_rice",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "sour_cream",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "sour_cream",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "soy_milk_unsweetened",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "soy_milk_unsweetened",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 642,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "soy_sauce",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "soy_sauce",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 642,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "soya_chunks",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "soya_chunks",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "spinach_palak",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "spinach_palak",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "sprouts_mix",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "sprouts_mix",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "strawberries",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "strawberries",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "sugar_white",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "sugar_white",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "suji_rava",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "suji_rava",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "sunflower_oil",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "sunflower_oil",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 642,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "sweet_corn_frozen",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "sweet_corn_frozen",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "sweet_potatoes",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "sweet_potatoes",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "tamarind_paste",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "tamarind_paste",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "tea_leaves",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "tea_leaves",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "tofu_firm",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "tofu_firm",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "tomato_sauce",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "tomato_sauce",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "tomatoes",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "tomatoes",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "toor_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "toor_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "tortilla_wraps",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "tortilla_wraps",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "turmeric_powder",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 229,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "turmeric_powder",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 459,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "urad_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "urad_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "vanilla_extract",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "vanilla_extract",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 642,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "vegetable_broth_carton",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "vegetable_broth_carton",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 642,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "vermicelli",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "vermicelli",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "walnuts",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "walnuts",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "whole_wheat_atta",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "whole_wheat_atta",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "whole_wheat_bread",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 275,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "whole_wheat_bread",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 486,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "zucchini",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 210,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "esselunga",
+      "ingredient_slug": "zucchini",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 367,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "all_purpose_flour",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "all_purpose_flour",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "almond_milk_unsweetened",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "almond_milk_unsweetened",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 560,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "almonds",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "almonds",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "apple_cider_vinegar",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "apple_cider_vinegar",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 560,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "apples",
+      "pack_label": "4 Count Bag",
+      "pack_quantity_base": 4,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "apples",
+      "pack_label": "8 Count Bag",
+      "pack_quantity_base": 8,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "asparagus",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "asparagus",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "avocado",
+      "pack_label": "4 Count Bag",
+      "pack_quantity_base": 4,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "avocado",
+      "pack_label": "8 Count Bag",
+      "pack_quantity_base": 8,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "baby_spinach",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "baby_spinach",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "bagels_whole_wheat",
+      "pack_label": "4 Count Bag",
+      "pack_quantity_base": 4,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "bagels_whole_wheat",
+      "pack_label": "8 Count Bag",
+      "pack_quantity_base": 8,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "baking_powder",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "baking_powder",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "bananas",
+      "pack_label": "4 Count Bag",
+      "pack_quantity_base": 4,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "bananas",
+      "pack_label": "8 Count Bag",
+      "pack_quantity_base": 8,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "basmati_rice",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "basmati_rice",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "bay_leaf",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "bay_leaf",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "beetroot",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "beetroot",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "bell_pepper_capsicum",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "bell_pepper_capsicum",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "besan",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "besan",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "biryani_masala",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "biryani_masala",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "black_pepper",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "black_pepper",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "blueberries_frozen",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "blueberries_frozen",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "bottle_gourd_lauki",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "bottle_gourd_lauki",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "broccoli",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "broccoli",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "brown_rice",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "brown_rice",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "butter",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "butter",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cabbage",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cabbage",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "canned_black_beans",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "canned_black_beans",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "canned_chickpeas",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "canned_chickpeas",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "canned_diced_tomatoes",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "canned_diced_tomatoes",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "canned_kidney_beans",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "canned_kidney_beans",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "canned_tuna",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "canned_tuna",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "carrots",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "carrots",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cashews",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cashews",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cauliflower",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cauliflower",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "celery",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "celery",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "chana_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "chana_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cheddar_cheese",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cheddar_cheese",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "chia_seeds",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "chia_seeds",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "chicken_breast",
+      "pack_label": "500g Tray",
+      "pack_quantity_base": 500,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "chicken_breast",
+      "pack_label": "1kg Family Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 739,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "chicken_broth_carton",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "chicken_broth_carton",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 560,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "chili_cumin_taco_spice",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "chili_cumin_taco_spice",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "chili_flakes",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "chili_flakes",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cinnamon_stick",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cinnamon_stick",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cloves",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cloves",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "coconut_grated_fresh",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "coconut_grated_fresh",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "coconut_milk_carton",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "coconut_milk_carton",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 560,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "coconut_oil",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "coconut_oil",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 560,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "coriander_leaves",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "coriander_leaves",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "coriander_powder",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "coriander_powder",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "corn_tortillas",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "corn_tortillas",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cornmeal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cornmeal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cottage_cheese",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cottage_cheese",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cucumber",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cucumber",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cumin_seeds",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "cumin_seeds",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "dijon_mustard",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "dijon_mustard",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "dry_red_chilies",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "dry_red_chilies",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "edamame_frozen",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "edamame_frozen",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "egg_whites_carton",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "egg_whites_carton",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 560,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "eggplant_brinjal",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "eggplant_brinjal",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "eggs",
+      "pack_label": "12 Count Carton",
+      "pack_quantity_base": 12,
+      "price_minor_units": 279,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "eggs",
+      "pack_label": "24 Count Pack",
+      "pack_quantity_base": 24,
+      "price_minor_units": 520,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "english_muffins",
+      "pack_label": "4 Count Bag",
+      "pack_quantity_base": 4,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "english_muffins",
+      "pack_label": "8 Count Bag",
+      "pack_quantity_base": 8,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "fennel_seeds",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "fennel_seeds",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "fenugreek_methi",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "fenugreek_methi",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "fenugreek_seeds",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "fenugreek_seeds",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "flax_seeds",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "flax_seeds",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "garam_masala",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "garam_masala",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "garlic",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "garlic",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "garlic_powder",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "garlic_powder",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "ghee",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "ghee",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 560,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "ginger",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "ginger",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "granola",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "granola",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "greek_yogurt",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "greek_yogurt",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "green_beans",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "green_beans",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "green_cardamom",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "green_cardamom",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "green_chili",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "green_chili",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "green_peas_frozen",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "green_peas_frozen",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "ground_beef_lean",
+      "pack_label": "500g Tray",
+      "pack_quantity_base": 500,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "ground_beef_lean",
+      "pack_label": "1kg Family Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 739,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "ground_cinnamon",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "ground_cinnamon",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "ground_turkey",
+      "pack_label": "500g Tray",
+      "pack_quantity_base": 500,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "ground_turkey",
+      "pack_label": "1kg Family Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 739,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "honey",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "honey",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "hot_sauce",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "hot_sauce",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 560,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "hummus",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "hummus",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "italian_herb_seasoning",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "italian_herb_seasoning",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "kabuli_chana",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "kabuli_chana",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "kala_chana",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "kala_chana",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "kale",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "kale",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "ketchup",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "ketchup",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "lemons",
+      "pack_label": "4 Count Bag",
+      "pack_quantity_base": 4,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "lemons",
+      "pack_label": "8 Count Bag",
+      "pack_quantity_base": 8,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "lettuce_romaine",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "lettuce_romaine",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mango_pickle",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mango_pickle",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "maple_syrup",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "maple_syrup",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 560,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "masoor_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "masoor_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mayonnaise",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mayonnaise",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "milk_uht",
+      "pack_label": "1L Carton",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": 90,
+      "opened_shelf_life_days": 5
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "milk_uht",
+      "pack_label": "2L Pack",
+      "pack_quantity_base": 2000,
+      "price_minor_units": 360,
+      "unopened_shelf_life_days": 90,
+      "opened_shelf_life_days": 5
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mint_leaves",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mint_leaves",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mixed_veggies_frozen",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mixed_veggies_frozen",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "moong_dal_yellow",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "moong_dal_yellow",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mozzarella_shredded",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mozzarella_shredded",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mushrooms",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mushrooms",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mushrooms_cremini",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mushrooms_cremini",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mustard_oil",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mustard_oil",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 560,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mustard_seeds",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "mustard_seeds",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "okra_bhindi",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "okra_bhindi",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "olive_oil",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "olive_oil",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 560,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "onion_powder",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "onion_powder",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "onions",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "onions",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "oranges",
+      "pack_label": "4 Count Bag",
+      "pack_quantity_base": 4,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "oranges",
+      "pack_label": "8 Count Bag",
+      "pack_quantity_base": 8,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "paneer",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "paneer",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "paprika",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "paprika",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "parmesan_grated",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "parmesan_grated",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "pasta_penne",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "pasta_penne",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "peanut_butter",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "peanut_butter",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "peanuts",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "peanuts",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "poha",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "poha",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "pork_loin_chop",
+      "pack_label": "500g Tray",
+      "pack_quantity_base": 500,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "pork_loin_chop",
+      "pack_label": "1kg Family Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 739,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "potatoes",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "potatoes",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "prawns_cleaned",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "prawns_cleaned",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "pumpkin_kaddu",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "pumpkin_kaddu",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "pumpkin_seeds",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "pumpkin_seeds",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "quinoa",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "quinoa",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "radish_mooli",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "radish_mooli",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "raisins",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "raisins",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "rajma",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "rajma",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "red_chili_powder",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "red_chili_powder",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "rolled_oats",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "rolled_oats",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "salmon_fillet",
+      "pack_label": "500g Tray",
+      "pack_quantity_base": 500,
+      "price_minor_units": 640,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "salmon_fillet",
+      "pack_label": "1kg Family Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 1184,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "salsa_jar",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "salsa_jar",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "salt",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "salt",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "sesame_seeds",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "sesame_seeds",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "sona_masoori_rice",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "sona_masoori_rice",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "sour_cream",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "sour_cream",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "soy_milk_unsweetened",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "soy_milk_unsweetened",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 560,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "soy_sauce",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "soy_sauce",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 560,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "soya_chunks",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "soya_chunks",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "spinach_palak",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "spinach_palak",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "sprouts_mix",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "sprouts_mix",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "strawberries",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "strawberries",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "sugar_white",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "sugar_white",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "suji_rava",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "suji_rava",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "sunflower_oil",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "sunflower_oil",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 560,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "sweet_corn_frozen",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "sweet_corn_frozen",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "sweet_potatoes",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "sweet_potatoes",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "tamarind_paste",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "tamarind_paste",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "tea_leaves",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "tea_leaves",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "tofu_firm",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "tofu_firm",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "tomato_sauce",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "tomato_sauce",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "tomatoes",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "tomatoes",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "toor_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "toor_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "tortilla_wraps",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "tortilla_wraps",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "turmeric_powder",
+      "pack_label": "100g Jar",
+      "pack_quantity_base": 100,
+      "price_minor_units": 199,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "turmeric_powder",
+      "pack_label": "250g Jar",
+      "pack_quantity_base": 250,
+      "price_minor_units": 400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "urad_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "urad_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "vanilla_extract",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "vanilla_extract",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 560,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "vegetable_broth_carton",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "vegetable_broth_carton",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 560,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "vermicelli",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "vermicelli",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "walnuts",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "walnuts",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "whole_wheat_atta",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "whole_wheat_atta",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "whole_wheat_bread",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 239,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "whole_wheat_bread",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 424,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "zucchini",
+      "pack_label": "300g Bag",
+      "pack_quantity_base": 300,
+      "price_minor_units": 183,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "lidl_it",
+      "ingredient_slug": "zucchini",
+      "pack_label": "600g Bag",
+      "pack_quantity_base": 600,
+      "price_minor_units": 320,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    }
+  ]
+}

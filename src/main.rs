@@ -47,7 +47,7 @@ async fn main() {
             .allow_headers(tower_http::cors::Any)
     };
 
-    let app = build_router(AppState { pool })
+    let app = build_router(AppState::new(pool))
         .layer(CompressionLayer::new())
         .layer(TraceLayer::new_for_http())
         .layer(cors);

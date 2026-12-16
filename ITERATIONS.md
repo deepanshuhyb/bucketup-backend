@@ -3,9 +3,9 @@
 - **Role:** backend
 - **Stack:** Rust, Axum, Tokio, SQLx, PostgreSQL, Serde, ts-rs
 - **Companion Repo:** https://github.com/deepanshuhyb/bucketup-web
-- **Current Milestone:** M4
-- **Latest Iteration:** IT-006
-- **Last Updated:** 2026-12-17 00:53
+- **Current Milestone:** M5
+- **Latest Iteration:** IT-007
+- **Last Updated:** 2026-12-17 00:57
 
 ---
 
@@ -13,19 +13,19 @@
 
 ### Architecture & Key Modules
 <!-- SNAPSHOT_ARCHITECTURE_START -->
-- Axum + Tokio + SQLx stateless REST API (`src/main.rs`, `src/routes/mod.rs`, `src/db/mod.rs`)
-- 7-stage deterministic Rust solver (`src/solver/`: `chunker`, `filter`, `selector`, `spoilage`, `aggregator`, `packer`, `budget`)
-- PostgreSQL 16 schema in `db/migrations/0001_initial_schema.sql` + 3 curated regional seed datasets
+- Axum + Tokio + SQLx stateless REST API (`src/main.rs`, `src/routes/mod.rs`, `src/db/mod.rs`) with 5-minute TTL in-memory `CatalogCache`
+- 7-stage deterministic Rust solver (`src/solver/`: `chunker`, `filter`, `selector`, `spoilage`, `aggregator`, `packer`, `budget`) with seasonal produce prioritization (`plan_month`)
+- PostgreSQL 16 schema (`0001_initial_schema.sql`, `0002_price_sync.sql`) + 9 curated regional seed datasets across India, USA, and EU
 - Auto-exported TypeScript DTO bindings via `ts-rs` (`bindings/` -> synced to `bucketup-web/src/types/generated/`)
 <!-- SNAPSHOT_ARCHITECTURE_END -->
 
 ### Active Contracts, Schemas & Endpoints
 <!-- SNAPSHOT_CONTRACTS_START -->
 - `GET /api/v1/health` — liveness + PostgreSQL ping
-- `GET /api/v1/regions` — active regions & nested stores
+- `GET /api/v1/regions` — active regions & nested stores (9 regions across IN, US, EU)
 - `GET /api/v1/pantry-staples?region_id=...` — regional pantry staples
 - `GET /api/v1/ingredients?region_id=...` — all regional ingredients for blacklist & Clear My Fridge search
-- `POST /api/v1/plan/generate` — deterministic meal + trip-split solver (supports `carryover_inventory` & `rolling_summary`)
+- `POST /api/v1/plan/generate` — deterministic meal + trip-split solver (supports `carryover_inventory`, `rolling_summary`, `plan_month`)
 - `POST /api/v1/plan/swap` — locked-meal preserving 1-tap swap
 - `POST /api/v1/plan/run-it-back` — repeat previous week with configurable dish shuffle ratio
 - `POST /api/v1/plan/refresh-week` — rolling Week 2+ refresh for 15–30 day plans
@@ -46,6 +46,12 @@
 ## Iteration Log
 
 <!-- ITERATION_LOG_START -->
+### [IT-007] 2026-12-17 00:57 · `major` · `M5` — Add seasonal produce solver boost, catalog cache, and 9-region IN/US/EU seeds
+- **Summary:** Added plan_month seasonal produce scoring (+12.0 per in-season ingredient) and is_in_season/is_seasonal_highlight DTO fields, a 5-minute TTL RwLock CatalogCache in AppState, and 6 new regional seed datasets (in_mh, in_ka, us_west, eu_de, eu_fr, eu_it) expanding the catalog to 9 active regions.
+- **Files:** `src/dto/mod.rs`, `src/solver/types.rs`, `src/solver/selector.rs`, `src/solver/aggregator.rs`, `src/solver/budget.rs`, `src/solver/mod.rs`, `src/routes/mod.rs`, `src/main.rs`, `db/seed/regions.json`, `db/seed/regions/in_mh/`, `db/seed/regions/in_ka/`, `db/seed/regions/us_west/`, `db/seed/regions/eu_de/`, `db/seed/regions/eu_fr/`, `db/seed/regions/eu_it/`
+- **Cross-Repo Impact:** Synced 39 TypeScript binding files (plan_month, is_in_season, is_seasonal_highlight) to bucketup-web/src/types/generated/.
+- **Verification:** validate_seed.py (PASS, 0 errors across 9 regions); cargo run --bin seed (applied); cargo test --no-fail-fast (51 lib + 1 price_sync = 52 passed); live POST /api/v1/plan/generate across all 9 regions (200 OK)
+
 ### [IT-006] 2026-12-17 00:53 · `major` · `M4` — Add price-sync staging pipeline, Clear My Fridge carryover, Run It Back, and Rolling Week APIs
 - **Summary:** Added 0002_price_sync.sql (price_sync_runs, price_staging), src/bin/price_sync.rs with >50%/zero/null anomaly guardrails, Clear My Fridge carryover prioritization & Trip 1 deduction, and POST /api/v1/plan/run-it-back + /plan/refresh-week endpoints.
 - **Files:** `db/migrations/0002_price_sync.sql`, `src/bin/price_sync.rs`, `src/dto/mod.rs`, `src/solver/selector.rs`, `src/solver/aggregator.rs`, `src/solver/mod.rs`, `src/routes/mod.rs`

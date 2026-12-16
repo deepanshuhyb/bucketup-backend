@@ -4,4 +4,4 @@ import type { IngredientCategory } from "./IngredientCategory";
 import type { SelectedPackDto } from "./SelectedPackDto";
 import type { StorageTipDto } from "./StorageTipDto";
 
-export type TripGroceryItemDto = { ingredient_id: string, canonical_name: string, category: IngredientCategory, base_unit: BaseUnit, required_quantity_base: number, purchased_quantity_base: number, leftover_quantity_base: number, line_total_minor_units: number, is_bulk_staple: boolean, carried_over_from_trip_1: boolean, packs: Array<SelectedPackDto>, storage_tip: StorageTipDto | null, store_search_url: string, };
+export type TripGroceryItemDto = { ingredient_id: string, canonical_name: string, category: IngredientCategory, base_unit: BaseUnit, required_quantity_base: number, purchased_quantity_base: number, leftover_quantity_base: number, line_total_minor_units: number, is_bulk_staple: boolean, carried_over_from_trip_1: boolean, is_in_season: boolean, packs: Array<SelectedPackDto>, storage_tip: StorageTipDto | null, store_search_url: string, };
