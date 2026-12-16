@@ -1,0 +1,3649 @@
+{
+  "recipes": [
+    {
+      "slug": "tn_idli_sambar",
+      "name": "Steamed Idli & Toor Sambar",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "balanced",
+        "high_carb"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "pressure_cooker",
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Steamed Idli & Toor Sambar.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Steamed Idli & Toor Sambar until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "idli_dosa_batter",
+          "quantity_base": 320,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "toor_dal",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sambar_powder",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sesame_gingelly_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_plain_dosa_chutney",
+      "name": "Crispy Dosa & Coconut Chutney",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "balanced",
+        "high_carb"
+      ],
+      "prep_time_mins": 20,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Crispy Dosa & Coconut Chutney.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Crispy Dosa & Coconut Chutney until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 600
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "idli_dosa_batter",
+          "quantity_base": 300,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coconut_grated_fresh",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "roasted_chana_dal",
+          "quantity_base": 30,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_chili",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_ven_pongal",
+      "name": "Ven Pongal (Ghee Pepper Pongal)",
+      "meal_slot": "breakfast",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_carb",
+        "balanced"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "pressure_cooker"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Ven Pongal (Ghee Pepper Pongal).",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Ven Pongal (Ghee Pepper Pongal) until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "moong_dal_yellow",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ghee",
+          "quantity_base": 25,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cumin_seeds",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cashews",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_pesarattu_moong_dosa",
+      "name": "Green Moong Pesarattu Dosa",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Green Moong Pesarattu Dosa.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Green Moong Pesarattu Dosa until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "whole_green_moong",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ginger",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_chili",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cumin_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_ragi_dosa",
+      "name": "Ragi Millet Dosa",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "weight_loss",
+        "balanced"
+      ],
+      "prep_time_mins": 20,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Ragi Millet Dosa.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Ragi Millet Dosa until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 600
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "ragi_flour",
+          "quantity_base": 130,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "idli_rice",
+          "quantity_base": 40,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cumin_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sesame_gingelly_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_rava_upma",
+      "name": "South Indian Rava Upma",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "balanced",
+        "high_carb"
+      ],
+      "prep_time_mins": 18,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for South Indian Rava Upma.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook South Indian Rava Upma until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 540
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "suji_rava",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "carrots",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_peas_frozen",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_semiya_upma",
+      "name": "Vermicelli Semiya Upma",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "balanced",
+        "high_carb"
+      ],
+      "prep_time_mins": 18,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Vermicelli Semiya Upma.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Vermicelli Semiya Upma until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 540
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "vermicelli",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "carrots",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "peanuts",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_adai_avial",
+      "name": "High-Protein Mixed Dal Adai",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for High-Protein Mixed Dal Adai.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook High-Protein Mixed Dal Adai until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "toor_dal",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chana_dal",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "urad_dal",
+          "quantity_base": 30,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "idli_rice",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "dry_red_chilies",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sesame_gingelly_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_oats_idli",
+      "name": "Steamed Oats & Carrot Idli",
+      "meal_slot": "breakfast",
+      "diet_type": "veg",
+      "goal_tags": [
+        "weight_loss",
+        "high_protein"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "pressure_cooker"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Steamed Oats & Carrot Idli.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Steamed Oats & Carrot Idli until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "rolled_oats",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curd_dahi",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "carrots",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_idiyappam_coconut",
+      "name": "Idiyappam with Coconut Milk",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_carb",
+        "balanced"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "pressure_cooker"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Idiyappam with Coconut Milk.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Idiyappam with Coconut Milk until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "idiyappam_rice_flour",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coconut_milk_carton",
+          "quantity_base": 200,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "jaggery",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_cardamom",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_egg_dosa_kari",
+      "name": "Mutta (Egg) Dosa",
+      "meal_slot": "breakfast",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 18,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Mutta (Egg) Dosa.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Mutta (Egg) Dosa until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 540
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "idli_dosa_batter",
+          "quantity_base": 280,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_egg_podimas_toast",
+      "name": "Chettinad Egg Podimas & Bread",
+      "meal_slot": "breakfast",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Chettinad Egg Podimas & Bread.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Chettinad Egg Podimas & Bread until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_bread",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_oats_egg_appam",
+      "name": "Savory Egg & Oats Uttapam",
+      "meal_slot": "breakfast",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 18,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Savory Egg & Oats Uttapam.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Savory Egg & Oats Uttapam until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 540
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "rolled_oats",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_chicken_keema_dosa",
+      "name": "Pepper Chicken Dosa",
+      "meal_slot": "breakfast",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Pepper Chicken Dosa.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Pepper Chicken Dosa until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "idli_dosa_batter",
+          "quantity_base": 280,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chicken_breast",
+          "quantity_base": 180,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_sambar_sadham",
+      "name": "Murungakkai Sambar & Rice",
+      "meal_slot": "lunch",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "balanced",
+        "high_carb"
+      ],
+      "prep_time_mins": 35,
+      "required_appliances": [
+        "pressure_cooker",
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Murungakkai Sambar & Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Murungakkai Sambar & Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1050
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "toor_dal",
+          "quantity_base": 130,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "drumstick_moringa",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tamarind_paste",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sambar_powder",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sesame_gingelly_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_rasam_rice_poriyal",
+      "name": "Tomato Rasam, Rice & Beans Poriyal",
+      "meal_slot": "lunch",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "weight_loss",
+        "balanced"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "pressure_cooker",
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Tomato Rasam, Rice & Beans Poriyal.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Tomato Rasam, Rice & Beans Poriyal until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "toor_dal",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_beans",
+          "quantity_base": 180,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "rasam_powder",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coconut_grated_fresh",
+          "quantity_base": 30,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sesame_gingelly_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_kootu_rice",
+      "name": "Snake Gourd Chana Dal Kootu & Rice",
+      "meal_slot": "lunch",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "balanced",
+        "weight_loss"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "pressure_cooker",
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Snake Gourd Chana Dal Kootu & Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Snake Gourd Chana Dal Kootu & Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "snake_gourd",
+          "quantity_base": 260,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chana_dal",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coconut_grated_fresh",
+          "quantity_base": 40,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cumin_seeds",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coconut_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_chana_sundal_pulao",
+      "name": "Kala Chana Coconut Pulao",
+      "meal_slot": "lunch",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 35,
+      "required_appliances": [
+        "pressure_cooker"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Kala Chana Coconut Pulao.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Kala Chana Coconut Pulao until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1050
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "kala_chana",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coconut_milk_carton",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "fennel_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coconut_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_soya_chettinad_rice",
+      "name": "Chettinad Soya Chunks & Rice",
+      "meal_slot": "lunch",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Chettinad Soya Chunks & Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Chettinad Soya Chunks & Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "soya_chunks",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_powder_madras",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_curd_rice_pickle",
+      "name": "Thayir Sadham (Curd Rice) & Poriyal",
+      "meal_slot": "lunch",
+      "diet_type": "veg",
+      "goal_tags": [
+        "balanced",
+        "high_carb"
+      ],
+      "prep_time_mins": 20,
+      "required_appliances": [
+        "pressure_cooker",
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Thayir Sadham (Curd Rice) & Poriyal.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Thayir Sadham (Curd Rice) & Poriyal until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 600
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curd_dahi",
+          "quantity_base": 260,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "carrots",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mango_pickle",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sesame_gingelly_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_paneer_chettinad_chapati",
+      "name": "Chettinad Paneer & Wheat Chapati",
+      "meal_slot": "lunch",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Chettinad Paneer & Wheat Chapati.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Chettinad Paneer & Wheat Chapati until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "paneer",
+          "quantity_base": 200,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_powder_madras",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_moru_kuzhambu_rice",
+      "name": "Ash Gourd Moru Kuzhambu & Rice",
+      "meal_slot": "lunch",
+      "diet_type": "veg",
+      "goal_tags": [
+        "weight_loss",
+        "balanced"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "pressure_cooker",
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Ash Gourd Moru Kuzhambu & Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Ash Gourd Moru Kuzhambu & Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "ash_gourd",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curd_dahi",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coconut_grated_fresh",
+          "quantity_base": 40,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cumin_seeds",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coconut_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_bisibelebath",
+      "name": "South Indian Sambar Sadham (Hot)",
+      "meal_slot": "lunch",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "balanced",
+        "high_carb"
+      ],
+      "prep_time_mins": 35,
+      "required_appliances": [
+        "pressure_cooker"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for South Indian Sambar Sadham (Hot).",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook South Indian Sambar Sadham (Hot) until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1050
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "toor_dal",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "carrots",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_beans",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sambar_powder",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tamarind_paste",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sesame_gingelly_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_egg_kuzhambu_rice",
+      "name": "Chettinad Egg Kuzhambu & Rice",
+      "meal_slot": "lunch",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Chettinad Egg Kuzhambu & Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Chettinad Egg Kuzhambu & Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_powder_madras",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sesame_gingelly_oil",
+          "quantity_base": 18,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_egg_fried_rice_tn",
+      "name": "Street-Style Egg Rice",
+      "meal_slot": "lunch",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 20,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Street-Style Egg Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Street-Style Egg Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 600
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cabbage",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "soy_sauce",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_chicken_chettinad_rice",
+      "name": "Chicken Chettinad & Steamed Rice",
+      "meal_slot": "lunch",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 40,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Chicken Chettinad & Steamed Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Chicken Chettinad & Steamed Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1200
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "chicken_thigh_curry_cut",
+          "quantity_base": 320,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_powder_madras",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 6,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sesame_gingelly_oil",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_meen_kuzhambu_rice",
+      "name": "Tamil Meen (Fish) Kuzhambu & Rice",
+      "meal_slot": "lunch",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 35,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Tamil Meen (Fish) Kuzhambu & Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Tamil Meen (Fish) Kuzhambu & Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1050
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "seer_fish_or_tilapia",
+          "quantity_base": 280,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tamarind_paste",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sambar_powder",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sesame_gingelly_oil",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_chicken_pepper_pulao",
+      "name": "Madras Pepper Chicken Rice",
+      "meal_slot": "lunch",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "pressure_cooker"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Madras Pepper Chicken Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Madras Pepper Chicken Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "chicken_breast",
+          "quantity_base": 280,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 6,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_veg_kurma_chapati",
+      "name": "Mixed Veg Kurma & Wheat Chapati",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "balanced",
+        "high_carb"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "pressure_cooker",
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Mixed Veg Kurma & Wheat Chapati.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Mixed Veg Kurma & Wheat Chapati until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "carrots",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_peas_frozen",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "potatoes",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coconut_grated_fresh",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "fennel_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_keerai_dal_rice",
+      "name": "Palak Keerai Kootu & Rice",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "weight_loss",
+        "high_protein"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "pressure_cooker",
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Palak Keerai Kootu & Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Palak Keerai Kootu & Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "spinach_palak",
+          "quantity_base": 240,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "moong_dal_yellow",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garlic",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cumin_seeds",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sesame_gingelly_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_vazhakkai_varuval_dal",
+      "name": "Raw Banana Varuval, Dal & Rice",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_carb",
+        "balanced"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Raw Banana Varuval, Dal & Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Raw Banana Varuval, Dal & Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "raw_banana_plantain",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "toor_dal",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "red_chili_powder",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 18,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_kovakkai_poriyal_chapati",
+      "name": "Kovakkai Fry, Dal & Chapati",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "weight_loss",
+        "balanced"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Kovakkai Fry, Dal & Chapati.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Kovakkai Fry, Dal & Chapati until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "ivy_gourd_tindora",
+          "quantity_base": 240,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "masoor_dal",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_tofu_pepper_fry_chapati",
+      "name": "Pepper Tofu Fry & Chapati",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 22,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Pepper Tofu Fry & Chapati.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Pepper Tofu Fry & Chapati until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 660
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "tofu_firm",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_paruppu_chapati_spinach",
+      "name": "Toor Paruppu Sabzi & Chapati",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "pressure_cooker",
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Toor Paruppu Sabzi & Chapati.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Toor Paruppu Sabzi & Chapati until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "toor_dal",
+          "quantity_base": 130,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "spinach_palak",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "asafoetida_hing",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sesame_gingelly_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_paneer_pepper_chapati",
+      "name": "Pepper Paneer Roast & Chapati",
+      "meal_slot": "dinner",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Pepper Paneer Roast & Chapati.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Pepper Paneer Roast & Chapati until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "paneer",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ghee",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_avial_chapati",
+      "name": "Traditional Avial & Wheat Chapati",
+      "meal_slot": "dinner",
+      "diet_type": "veg",
+      "goal_tags": [
+        "weight_loss",
+        "balanced"
+      ],
+      "prep_time_mins": 35,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Traditional Avial & Wheat Chapati.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Traditional Avial & Wheat Chapati until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1050
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "drumstick_moringa",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "carrots",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_beans",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curd_dahi",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coconut_grated_fresh",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coconut_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_egg_varuval_chapati",
+      "name": "Pepper Egg Roast & Chapati",
+      "meal_slot": "dinner",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Pepper Egg Roast & Chapati.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Pepper Egg Roast & Chapati until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_egg_kothu_chapati",
+      "name": "Egg Kothu Chapati",
+      "meal_slot": "dinner",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Egg Kothu Chapati.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Egg Kothu Chapati until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_powder_madras",
+          "quantity_base": 6,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_chicken_sukha_chapati",
+      "name": "Chicken Chukka & Wheat Chapati",
+      "meal_slot": "dinner",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 35,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Chicken Chukka & Wheat Chapati.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Chicken Chukka & Wheat Chapati until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1050
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "chicken_breast",
+          "quantity_base": 300,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 6,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "fennel_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sesame_gingelly_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_fish_tawa_fry_rasam",
+      "name": "Tawa Seer Fish, Rasam & Rice",
+      "meal_slot": "dinner",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Tawa Seer Fish, Rasam & Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Tawa Seer Fish, Rasam & Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "seer_fish_or_tilapia",
+          "quantity_base": 280,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "rasam_powder",
+          "quantity_base": 6,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_prawns_pepper_roast",
+      "name": "Prawns Pepper Masala & Rice",
+      "meal_slot": "dinner",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Prawns Pepper Masala & Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Prawns Pepper Masala & Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "prawns_cleaned",
+          "quantity_base": 260,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sona_masoori_rice",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_mushroom_chettinad_chapati",
+      "name": "Mushroom Chettinad & Chapati",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "weight_loss",
+        "balanced"
+      ],
+      "prep_time_mins": 28,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Mushroom Chettinad & Chapati.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Mushroom Chettinad & Chapati until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 840
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "mushrooms",
+          "quantity_base": 240,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_powder_madras",
+          "quantity_base": 7,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_chana_sundal",
+      "name": "Temple-Style Chana Sundal",
+      "meal_slot": "snack",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [
+        "pressure_cooker"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Temple-Style Chana Sundal.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Temple-Style Chana Sundal until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "kabuli_chana",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coconut_grated_fresh",
+          "quantity_base": 25,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_moong_sundal",
+      "name": "Green Moong Sundal",
+      "meal_slot": "snack",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [
+        "pressure_cooker"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Green Moong Sundal.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Green Moong Sundal until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "whole_green_moong",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coconut_grated_fresh",
+          "quantity_base": 25,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_peanut_sundal",
+      "name": "Boiled Peanut Sundal",
+      "meal_slot": "snack",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [
+        "pressure_cooker"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Boiled Peanut Sundal.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Boiled Peanut Sundal until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "peanuts",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 40,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 40,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chaat_masala",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lemons",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_ragi_malt_drink",
+      "name": "Warm Ragi Malt",
+      "meal_slot": "snack",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_carb",
+        "balanced"
+      ],
+      "prep_time_mins": 10,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Warm Ragi Malt.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Warm Ragi Malt until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "ragi_flour",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "soy_milk_unsweetened",
+          "quantity_base": 300,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "jaggery",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_cardamom",
+          "quantity_base": 1,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_banana_peanut_bowl",
+      "name": "Banana & Roasted Peanuts",
+      "meal_slot": "snack",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_carb",
+        "balanced"
+      ],
+      "prep_time_mins": 5,
+      "required_appliances": [],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Banana & Roasted Peanuts.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Banana & Roasted Peanuts until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "bananas",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "peanuts",
+          "quantity_base": 40,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_buttermilk_cucumber",
+      "name": "Neer Mor (Spiced Buttermilk) & Apple",
+      "meal_slot": "snack",
+      "diet_type": "veg",
+      "goal_tags": [
+        "weight_loss",
+        "balanced"
+      ],
+      "prep_time_mins": 5,
+      "required_appliances": [],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Neer Mor (Spiced Buttermilk) & Apple.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Neer Mor (Spiced Buttermilk) & Apple until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "buttermilk_chaas",
+          "quantity_base": 350,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "apples",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ginger",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_paneer_pepper_skewers",
+      "name": "Pepper Paneer Tawa Cubes",
+      "meal_slot": "snack",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 12,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Pepper Paneer Tawa Cubes.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Pepper Paneer Tawa Cubes until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 360
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "paneer",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ghee",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_boiled_eggs_pepper",
+      "name": "Pepper & Curry Leaf Boiled Eggs",
+      "meal_slot": "snack",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 12,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Pepper & Curry Leaf Boiled Eggs.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Pepper & Curry Leaf Boiled Eggs until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 360
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 2,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_egg_paniyaram",
+      "name": "Quick Egg & Onion Omelette",
+      "meal_slot": "snack",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 10,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Quick Egg & Onion Omelette.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Quick Egg & Onion Omelette until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 40,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "tn_chicken_pepper_bites_tn",
+      "name": "Chettinad Chicken Bites",
+      "meal_slot": "snack",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Chettinad Chicken Bites.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Chettinad Chicken Bites until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "chicken_breast",
+          "quantity_base": 180,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_powder_madras",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curry_leaves",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    }
+  ]
+}

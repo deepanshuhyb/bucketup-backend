@@ -1,0 +1,33 @@
+name: Backend CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  seed-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate regional seed data
+        run: python3 db/seed/scripts/validate_seed.py
+
+  test-and-bindings:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Run cargo test
+        run: cargo test --no-fail-fast
+      - name: Verify ts-rs bindings are up-to-date
+        run: |
+          TS_RS_EXPORT_DIR="$(pwd)/bindings" cargo test export_bindings
+          git diff --exit-code bindings/

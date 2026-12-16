@@ -1,0 +1,76 @@
+{
+  "regions": [
+    {
+      "slug": "in_up",
+      "country_code": "IN",
+      "sub_region": "Uttar Pradesh (North India)",
+      "currency_code": "INR",
+      "display_unit_system": "metric",
+      "is_active": true,
+      "stores": [
+        {
+          "slug": "blinkit",
+          "name": "Blinkit",
+          "search_url_template": "https://blinkit.com/s/?q={query}",
+          "is_active": true
+        },
+        {
+          "slug": "reliance_mart",
+          "name": "Reliance Mart",
+          "search_url_template": "https://www.jiomart.com/search/{query}",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "slug": "in_tn",
+      "country_code": "IN",
+      "sub_region": "Tamil Nadu (South India)",
+      "currency_code": "INR",
+      "display_unit_system": "metric",
+      "is_active": true,
+      "stores": [
+        {
+          "slug": "blinkit",
+          "name": "Blinkit",
+          "search_url_template": "https://blinkit.com/s/?q={query}",
+          "is_active": true
+        },
+        {
+          "slug": "reliance_mart",
+          "name": "Reliance Mart",
+          "search_url_template": "https://www.jiomart.com/search/{query}",
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "slug": "us_midwest",
+      "country_code": "US",
+      "sub_region": "Midwest (US Baseline)",
+      "currency_code": "USD",
+      "display_unit_system": "us_customary",
+      "is_active": true,
+      "stores": [
+        {
+          "slug": "walmart",
+          "name": "Walmart",
+          "search_url_template": "https://www.walmart.com/search?q={query}",
+          "is_active": true
+        },
+        {
+          "slug": "aldi",
+          "name": "Aldi",
+          "search_url_template": "https://new.aldi.us/results?q={query}",
+          "is_active": true
+        },
+        {
+          "slug": "costco",
+          "name": "Costco",
+          "search_url_template": "https://www.costco.com/CatalogSearch?keyword={query}",
+          "is_active": true
+        }
+      ]
+    }
+  ]
+}

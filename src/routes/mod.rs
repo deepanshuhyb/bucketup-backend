@@ -1,0 +1,175 @@
+use std::collections::BTreeMap;
+
+use axum::{
+    extract::{Query, State},
+    routing::{get, post},
+    Json, Router,
+};
+use serde::Deserialize;
+use sqlx::PgPool;
+use uuid::Uuid;
+
+use crate::{
+    db,
+    dto::{
+        BaseUnit, DisplayUnitSystem, GeneratePlanRequest, HealthResponse, IngredientCategory,
+        PantryStapleDto, PantryStaplesResponse, PlanResponse, RegionDto, RegionsResponse, StoreDto,
+        SwapPlanRequest,
+    },
+    error::ApiError,
+    solver::{self, types::CatalogSnapshot},
+};
+
+#[derive(Debug, Clone)]
+pub struct AppState {
+    pub pool: PgPool,
+}
+
+#[derive(Debug, Deserialize)]
+pub struct PantryQuery {
+    pub region_id: Uuid,
+}
+
+pub fn build_router(state: AppState) -> Router {
+    Router::new()
+        .route("/api/v1/health", get(health))
+        .route("/api/v1/regions", get(get_regions))
+        .route("/api/v1/pantry-staples", get(get_pantry_staples))
+        .route("/api/v1/plan/generate", post(generate_plan))
+        .route("/api/v1/plan/swap", post(swap_plan))
+        .with_state(state)
+}
+
+async fn health(State(state): State<AppState>) -> Json<HealthResponse> {
+    let db_ok = db::check_db(&state.pool).await.is_ok();
+    Json(HealthResponse {
+        status: if db_ok { "ok" } else { "degraded" }.to_string(),
+        db_ok,
+        version: env!("CARGO_PKG_VERSION").to_string(),
+    })
+}
+
+async fn get_regions(State(state): State<AppState>) -> Result<Json<RegionsResponse>, ApiError> {
+    let regions = db::list_active_regions(&state.pool).await?;
+    let stores = db::list_active_stores(&state.pool).await?;
+
+    let mut stores_by_region: BTreeMap<Uuid, Vec<StoreDto>> = BTreeMap::new();
+    for store in stores {
+        stores_by_region
+            .entry(store.region_id)
+            .or_default()
+            .push(StoreDto {
+                id: store.id,
+                slug: store.slug,
+                name: store.name,
+                search_url_template: store.search_url_template,
+            });
+    }
+
+    let mut result = Vec::with_capacity(regions.len());
+    for region in regions {
+        let display_unit_system = match region.display_unit_system.as_str() {
+            "us_customary" => DisplayUnitSystem::UsCustomary,
+            _ => DisplayUnitSystem::Metric,
+        };
+        let region_stores = stores_by_region.remove(&region.id).unwrap_or_default();
+        result.push(RegionDto {
+            id: region.id,
+            slug: region.slug,
+            country_code: region.country_code,
+            sub_region: region.sub_region,
+            currency_code: region.currency_code,
+            display_unit_system,
+            stores: region_stores,
+        });
+    }
+
+    Ok(Json(RegionsResponse { regions: result }))
+}
+
+async fn get_pantry_staples(
+    State(state): State<AppState>,
+    Query(query): Query<PantryQuery>,
+) -> Result<Json<PantryStaplesResponse>, ApiError> {
+    if !db::region_exists(&state.pool, query.region_id).await? {
+        return Err(ApiError::NotFound(format!(
+            "Active region {} not found",
+            query.region_id
+        )));
+    }
+
+    let rows = db::list_regional_pantry_staples(&state.pool, query.region_id).await?;
+    let staples = rows
+        .into_iter()
+        .map(|row| PantryStapleDto {
+            ingredient_id: row.id,
+            slug: row.slug,
+            canonical_name: row.canonical_name,
+            category: parse_category(&row.category),
+            base_unit: parse_base_unit(&row.base_unit),
+        })
+        .collect();
+
+    Ok(Json(PantryStaplesResponse {
+        region_id: query.region_id,
+        staples,
+    }))
+}
+
+async fn generate_plan(
+    State(state): State<AppState>,
+    Json(payload): Json<GeneratePlanRequest>,
+) -> Result<Json<PlanResponse>, ApiError> {
+    let loaded = db::load_region_catalog(&state.pool, payload.region_id, payload.store_id)
+        .await?
+        .ok_or_else(|| {
+            ApiError::NotFound(format!(
+                "Active region {} or store {} not found",
+                payload.region_id, payload.store_id
+            ))
+        })?;
+
+    let snapshot = CatalogSnapshot::from_loaded(loaded);
+    let plan = solver::solve_plan(&snapshot, &payload)?;
+    Ok(Json(plan))
+}
+
+async fn swap_plan(
+    State(state): State<AppState>,
+    Json(payload): Json<SwapPlanRequest>,
+) -> Result<Json<PlanResponse>, ApiError> {
+    let loaded = db::load_region_catalog(
+        &state.pool,
+        payload.constraints.region_id,
+        payload.constraints.store_id,
+    )
+    .await?
+    .ok_or_else(|| {
+        ApiError::NotFound(format!(
+            "Active region {} or store {} not found",
+            payload.constraints.region_id, payload.constraints.store_id
+        ))
+    })?;
+
+    let snapshot = CatalogSnapshot::from_loaded(loaded);
+    let plan = solver::swap_plan(&snapshot, &payload)?;
+    Ok(Json(plan))
+}
+
+fn parse_category(raw: &str) -> IngredientCategory {
+    match raw {
+        "produce" => IngredientCategory::Produce,
+        "protein" => IngredientCategory::Protein,
+        "dairy" => IngredientCategory::Dairy,
+        "spice" => IngredientCategory::Spice,
+        _ => IngredientCategory::DryStaple,
+    }
+}
+
+fn parse_base_unit(raw: &str) -> BaseUnit {
+    match raw {
+        "ml" => BaseUnit::Ml,
+        "count" => BaseUnit::Count,
+        _ => BaseUnit::G,
+    }
+}

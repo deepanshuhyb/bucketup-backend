@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: bucketup-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-bucketup}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-bucketup}
+      POSTGRES_DB: ${POSTGRES_DB:-bucketup}
+    ports:
+      - "${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - bucketup_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-bucketup} -d ${POSTGRES_DB:-bucketup}"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+volumes:
+  bucketup_pg_data:

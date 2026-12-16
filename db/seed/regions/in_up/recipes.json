@@ -1,0 +1,3673 @@
+{
+  "recipes": [
+    {
+      "slug": "up_poha_peanuts",
+      "name": "Kanda Poha with Peanuts",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "balanced",
+        "weight_loss"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Kanda Poha with Peanuts.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Kanda Poha with Peanuts until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "poha",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "peanuts",
+          "quantity_base": 30,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_chili",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lemons",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_moong_dal_chilla",
+      "name": "Moong Dal Chilla",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 20,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Moong Dal Chilla.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Moong Dal Chilla until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 600
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "moong_dal_yellow",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_chili",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ginger",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coriander_leaves",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_besan_chilla",
+      "name": "Besan Chilla with Spinach",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Besan Chilla with Spinach.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Besan Chilla with Spinach until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "besan",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "spinach_palak",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_masala_oats",
+      "name": "Desi Masala Oats",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "weight_loss",
+        "balanced"
+      ],
+      "prep_time_mins": 12,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Desi Masala Oats.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Desi Masala Oats until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 360
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "rolled_oats",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_peas_frozen",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cumin_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_dalia_khichdi_bf",
+      "name": "Vegetable Dalia Porridge",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "weight_loss",
+        "balanced"
+      ],
+      "prep_time_mins": 20,
+      "required_appliances": [
+        "pressure_cooker"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Vegetable Dalia Porridge.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Vegetable Dalia Porridge until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 600
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "dalia",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "moong_dal_yellow",
+          "quantity_base": 40,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "carrots",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_peas_frozen",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cumin_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_paneer_bhurji_toast",
+      "name": "Paneer Bhurji & Toast",
+      "meal_slot": "breakfast",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Paneer Bhurji & Toast.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Paneer Bhurji & Toast until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "paneer",
+          "quantity_base": 180,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_bread",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "butter",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_aloo_paratha_curd",
+      "name": "Aloo Paratha with Curd",
+      "meal_slot": "breakfast",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_carb",
+        "balanced"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Aloo Paratha with Curd.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Aloo Paratha with Curd until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 180,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "potatoes",
+          "quantity_base": 200,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_chili",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curd_dahi",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ghee",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_methi_thepla_curd",
+      "name": "Methi Paratha & Dahi",
+      "meal_slot": "breakfast",
+      "diet_type": "veg",
+      "goal_tags": [
+        "balanced",
+        "weight_loss"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Methi Paratha & Dahi.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Methi Paratha & Dahi until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "fenugreek_methi",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curd_dahi",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ghee",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_milk_oats_banana",
+      "name": "Warm Oats with Milk & Banana",
+      "meal_slot": "breakfast",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_carb",
+        "balanced"
+      ],
+      "prep_time_mins": 10,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Warm Oats with Milk & Banana.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Warm Oats with Milk & Banana until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "rolled_oats",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "milk_fresh_pouch",
+          "quantity_base": 400,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "bananas",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "almonds",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "honey",
+          "quantity_base": 15,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_suji_upma",
+      "name": "Suji Upma with Veggies",
+      "meal_slot": "breakfast",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "balanced",
+        "high_carb"
+      ],
+      "prep_time_mins": 18,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Suji Upma with Veggies.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Suji Upma with Veggies until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 540
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "suji_rava",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "carrots",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_peas_frozen",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "peanuts",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_masala_omelette_toast",
+      "name": "Masala Omelette & Toast",
+      "meal_slot": "breakfast",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 12,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Masala Omelette & Toast.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Masala Omelette & Toast until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 360
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_bread",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_chili",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "butter",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_egg_bhurji_paratha",
+      "name": "Anda Bhurji & Wheat Roti",
+      "meal_slot": "breakfast",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 20,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Anda Bhurji & Wheat Roti.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Anda Bhurji & Wheat Roti until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 600
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_boiled_egg_poha",
+      "name": "Egg & Peanut Poha Bowl",
+      "meal_slot": "breakfast",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Egg & Peanut Poha Bowl.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Egg & Peanut Poha Bowl until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "poha",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "peanuts",
+          "quantity_base": 25,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_chicken_keema_sandwich",
+      "name": "Spiced Chicken Sandwich",
+      "meal_slot": "breakfast",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 20,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Spiced Chicken Sandwich.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Spiced Chicken Sandwich until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 600
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "chicken_breast",
+          "quantity_base": 200,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_bread",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garam_masala",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_toor_dal_chawal",
+      "name": "Arhar (Toor) Dal & Jeera Rice",
+      "meal_slot": "lunch",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "balanced",
+        "high_carb"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "pressure_cooker",
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Arhar (Toor) Dal & Jeera Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Arhar (Toor) Dal & Jeera Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "toor_dal",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "basmati_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cumin_seeds",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_rajma_chawal",
+      "name": "North Indian Rajma Chawal",
+      "meal_slot": "lunch",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 40,
+      "required_appliances": [
+        "pressure_cooker",
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for North Indian Rajma Chawal.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook North Indian Rajma Chawal until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1200
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "rajma",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "basmati_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ginger",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garlic",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garam_masala",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_chole_roti",
+      "name": "Pindi Chole & Wheat Roti",
+      "meal_slot": "lunch",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 40,
+      "required_appliances": [
+        "pressure_cooker",
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Pindi Chole & Wheat Roti.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Pindi Chole & Wheat Roti until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1200
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "kabuli_chana",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 180,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "amchur_powder",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garam_masala",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_soya_matar_rice",
+      "name": "Soya Chunks & Peas Pulao",
+      "meal_slot": "lunch",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "pressure_cooker"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Soya Chunks & Peas Pulao.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Soya Chunks & Peas Pulao until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "soya_chunks",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "basmati_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_peas_frozen",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "biryani_masala",
+          "quantity_base": 6,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_kala_chana_masala",
+      "name": "Kala Chana Masala & Roti",
+      "meal_slot": "lunch",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 35,
+      "required_appliances": [
+        "pressure_cooker",
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Kala Chana Masala & Roti.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Kala Chana Masala & Roti until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1050
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "kala_chana",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coriander_powder",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_palak_paneer_roti",
+      "name": "Palak Paneer & Whole Wheat Roti",
+      "meal_slot": "lunch",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Palak Paneer & Whole Wheat Roti.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Palak Paneer & Whole Wheat Roti until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "spinach_palak",
+          "quantity_base": 250,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "paneer",
+          "quantity_base": 200,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garlic",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ghee",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_matar_paneer_rice",
+      "name": "Matar Paneer with Steamed Rice",
+      "meal_slot": "lunch",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Matar Paneer with Steamed Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Matar Paneer with Steamed Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "paneer",
+          "quantity_base": 200,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_peas_frozen",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "basmati_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garam_masala",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_kadhi_chawal",
+      "name": "Besan Kadhi & Rice",
+      "meal_slot": "lunch",
+      "diet_type": "veg",
+      "goal_tags": [
+        "balanced",
+        "high_carb"
+      ],
+      "prep_time_mins": 35,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Besan Kadhi & Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Besan Kadhi & Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1050
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "curd_dahi",
+          "quantity_base": 250,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "besan",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "basmati_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "fenugreek_seeds",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_paneer_tawa_pulao",
+      "name": "Paneer Tawa Pulao",
+      "meal_slot": "lunch",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Paneer Tawa Pulao.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Paneer Tawa Pulao until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "basmati_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "paneer",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "bell_pepper_capsicum",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "pav_bhaji_masala",
+          "quantity_base": 6,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "butter",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_anda_curry_rice",
+      "name": "UP Style Egg Curry & Rice",
+      "meal_slot": "lunch",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for UP Style Egg Curry & Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook UP Style Egg Curry & Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "basmati_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 110,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ginger",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garlic",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_oil",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garam_masala",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_egg_biryani",
+      "name": "Egg Masala Biryani",
+      "meal_slot": "lunch",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 35,
+      "required_appliances": [
+        "pressure_cooker"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Egg Masala Biryani.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Egg Masala Biryani until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1050
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "basmati_rice",
+          "quantity_base": 180,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curd_dahi",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "biryani_masala",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ghee",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_chicken_curry_roti",
+      "name": "Homestyle Chicken Curry & Roti",
+      "meal_slot": "lunch",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 40,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Homestyle Chicken Curry & Roti.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Homestyle Chicken Curry & Roti until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1200
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "chicken_thigh_curry_cut",
+          "quantity_base": 320,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 110,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 110,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ginger",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garlic",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_oil",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garam_masala",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_chicken_breast_pulao",
+      "name": "High-Protein Chicken Pulao",
+      "meal_slot": "lunch",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "pressure_cooker"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for High-Protein Chicken Pulao.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook High-Protein Chicken Pulao until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "chicken_breast",
+          "quantity_base": 280,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "basmati_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_peas_frozen",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "biryani_masala",
+          "quantity_base": 6,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_rohu_fish_curry_rice",
+      "name": "Rohu Fish Curry & Rice",
+      "meal_slot": "lunch",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 35,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Rohu Fish Curry & Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Rohu Fish Curry & Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1050
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "rohu_fish_fillet",
+          "quantity_base": 280,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "basmati_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_seeds",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_oil",
+          "quantity_base": 20,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_moong_masoor_khichdi",
+      "name": "Moong-Masoor Dal Khichdi",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "weight_loss",
+        "balanced"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "pressure_cooker"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Moong-Masoor Dal Khichdi.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Moong-Masoor Dal Khichdi until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "moong_dal_yellow",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "masoor_dal",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "basmati_rice",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "carrots",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cumin_seeds",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_bhindi_masala_roti",
+      "name": "Bhindi Do Pyaza & Roti",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "weight_loss",
+        "balanced"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Bhindi Do Pyaza & Roti.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Bhindi Do Pyaza & Roti until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "okra_bhindi",
+          "quantity_base": 300,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "amchur_powder",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_oil",
+          "quantity_base": 18,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_aloo_gobhi_roti",
+      "name": "Aloo Gobhi Sabzi & Roti",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "balanced",
+        "high_carb"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Aloo Gobhi Sabzi & Roti.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Aloo Gobhi Sabzi & Roti until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "cauliflower",
+          "quantity_base": 250,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "potatoes",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cumin_seeds",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_oil",
+          "quantity_base": 18,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_lauki_chana_dal",
+      "name": "Lauki Chana Dal & Roti",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "weight_loss",
+        "high_protein"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "pressure_cooker",
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Lauki Chana Dal & Roti.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Lauki Chana Dal & Roti until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "bottle_gourd_lauki",
+          "quantity_base": 300,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chana_dal",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cumin_seeds",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_tofu_bhurji_roti",
+      "name": "Spiced Tofu Bhurji & Roti",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 20,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Spiced Tofu Bhurji & Roti.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Spiced Tofu Bhurji & Roti until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 600
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "tofu_firm",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 70,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_baingan_bharta_roti",
+      "name": "Baingan Bharta & Wheat Roti",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "weight_loss",
+        "balanced"
+      ],
+      "prep_time_mins": 35,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Baingan Bharta & Wheat Roti.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Baingan Bharta & Wheat Roti until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1050
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "eggplant_brinjal",
+          "quantity_base": 320,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garlic",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_oil",
+          "quantity_base": 18,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_kadai_paneer_roti",
+      "name": "Kadai Paneer & Whole Wheat Roti",
+      "meal_slot": "dinner",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Kadai Paneer & Whole Wheat Roti.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Kadai Paneer & Whole Wheat Roti until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "paneer",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "bell_pepper_capsicum",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "coriander_powder",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ghee",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_dal_tadka_paneer",
+      "name": "Yellow Dal Tadka & Jeera Paneer",
+      "meal_slot": "dinner",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "pressure_cooker",
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Yellow Dal Tadka & Jeera Paneer.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Yellow Dal Tadka & Jeera Paneer until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "toor_dal",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "paneer",
+          "quantity_base": 140,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 90,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cumin_seeds",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ghee",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_mushroom_matar_roti",
+      "name": "Mushroom Matar Masala & Roti",
+      "meal_slot": "dinner",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "weight_loss",
+        "balanced"
+      ],
+      "prep_time_mins": 28,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Mushroom Matar Masala & Roti.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Mushroom Matar Masala & Roti until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 840
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "mushrooms",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "green_peas_frozen",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garam_masala",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_egg_tadka_dal_roti",
+      "name": "Anda Dal Tadka & Roti",
+      "meal_slot": "dinner",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 28,
+      "required_appliances": [
+        "pressure_cooker",
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Anda Dal Tadka & Roti.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Anda Dal Tadka & Roti until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 840
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "chana_dal",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_egg_fried_rice_desi",
+      "name": "Desi Egg Fried Rice",
+      "meal_slot": "dinner",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 20,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Desi Egg Fried Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Desi Egg Fried Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 600
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "basmati_rice",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cabbage",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "carrots",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "soy_sauce",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 4,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_tandoori_chicken_salad",
+      "name": "Tawa Chicken Tikka & Salad",
+      "meal_slot": "dinner",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 30,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Tawa Chicken Tikka & Salad.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Tawa Chicken Tikka & Salad until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 900
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "chicken_breast",
+          "quantity_base": 320,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curd_dahi",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cucumber",
+          "quantity_base": 120,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "garam_masala",
+          "quantity_base": 5,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lemons",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 12,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_palak_chicken_roti",
+      "name": "Saag Chicken & Wheat Roti",
+      "meal_slot": "dinner",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 35,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Saag Chicken & Wheat Roti.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Saag Chicken & Wheat Roti until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 1050
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "chicken_thigh_curry_cut",
+          "quantity_base": 300,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "spinach_palak",
+          "quantity_base": 220,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "mustard_oil",
+          "quantity_base": 18,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_prawns_masala_rice",
+      "name": "Tawa Prawns Masala & Rice",
+      "meal_slot": "dinner",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 25,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": true,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Tawa Prawns Masala & Rice.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Tawa Prawns Masala & Rice until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 750
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "prawns_cleaned",
+          "quantity_base": 260,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "basmati_rice",
+          "quantity_base": 150,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "turmeric_powder",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 15,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 5,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_kala_chana_chaat",
+      "name": "Kala Chana Sprout Chaat",
+      "meal_slot": "snack",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [
+        "pressure_cooker"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Kala Chana Sprout Chaat.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Kala Chana Sprout Chaat until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "kala_chana",
+          "quantity_base": 100,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cucumber",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chaat_masala",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lemons",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_roasted_makhana",
+      "name": "Roasted Jeera Makhana",
+      "meal_slot": "snack",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "weight_loss",
+        "balanced"
+      ],
+      "prep_time_mins": 10,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Roasted Jeera Makhana.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Roasted Jeera Makhana until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "makhana",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 8,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cumin_seeds",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chaat_masala",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 2,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_sprouts_salad",
+      "name": "Lemon Mixed Sprouts Salad",
+      "meal_slot": "snack",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 10,
+      "required_appliances": [],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Lemon Mixed Sprouts Salad.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Lemon Mixed Sprouts Salad until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "sprouts_mix",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cucumber",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 40,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lemons",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chaat_masala",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 2,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_peanut_chana_bhel",
+      "name": "Murmura Peanut Bhel",
+      "meal_slot": "snack",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "balanced",
+        "high_carb"
+      ],
+      "prep_time_mins": 10,
+      "required_appliances": [],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Murmura Peanut Bhel.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Murmura Peanut Bhel until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "rice_flakes_murmura",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "peanuts",
+          "quantity_base": 30,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "onions",
+          "quantity_base": 40,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "tomatoes",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sev_besan",
+          "quantity_base": 25,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chaat_masala",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 2,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_sattu_banana_shake",
+      "name": "Sattu Banana Protein Drink",
+      "meal_slot": "snack",
+      "diet_type": "vegan",
+      "goal_tags": [
+        "high_protein",
+        "high_carb"
+      ],
+      "prep_time_mins": 5,
+      "required_appliances": [],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Sattu Banana Protein Drink.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Sattu Banana Protein Drink until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "whey_or_plant_protein",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "bananas",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "soy_milk_unsweetened",
+          "quantity_base": 350,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "jaggery",
+          "quantity_base": 15,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_paneer_tikka_bites",
+      "name": "Tawa Paneer Tikka Cubes",
+      "meal_slot": "snack",
+      "diet_type": "veg",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 18,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Tawa Paneer Tikka Cubes.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Tawa Paneer Tikka Cubes until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 540
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "paneer",
+          "quantity_base": 160,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "curd_dahi",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "bell_pepper_capsicum",
+          "quantity_base": 60,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chaat_masala",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "ghee",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_dahi_cucumber_raita",
+      "name": "Spiced Dahi & Apple Bowl",
+      "meal_slot": "snack",
+      "diet_type": "veg",
+      "goal_tags": [
+        "weight_loss",
+        "balanced"
+      ],
+      "prep_time_mins": 5,
+      "required_appliances": [],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Spiced Dahi & Apple Bowl.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Spiced Dahi & Apple Bowl until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 300
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "curd_dahi",
+          "quantity_base": 250,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "apples",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "cumin_seeds",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chaat_masala",
+          "quantity_base": 2,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_boiled_eggs_chaat",
+      "name": "Spiced Boiled Eggs",
+      "meal_slot": "snack",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 12,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Spiced Boiled Eggs.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Spiced Boiled Eggs until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 360
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "chaat_masala",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 2,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 2,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_egg_wrap_quick",
+      "name": "Quick Egg & Spinach Roll",
+      "meal_slot": "snack",
+      "diet_type": "eggetarian",
+      "goal_tags": [
+        "high_protein",
+        "balanced"
+      ],
+      "prep_time_mins": 12,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Quick Egg & Spinach Roll.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Quick Egg & Spinach Roll until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 360
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "eggs",
+          "quantity_base": 3,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "whole_wheat_atta",
+          "quantity_base": 80,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "spinach_palak",
+          "quantity_base": 50,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    },
+    {
+      "slug": "up_grilled_chicken_bites",
+      "name": "Pepper Chicken Tawa Bites",
+      "meal_slot": "snack",
+      "diet_type": "non_veg",
+      "goal_tags": [
+        "high_protein",
+        "weight_loss"
+      ],
+      "prep_time_mins": 15,
+      "required_appliances": [
+        "gas_stove"
+      ],
+      "batch_friendly": false,
+      "base_servings": 2,
+      "instructions_json": [
+        {
+          "step": 1,
+          "text": "Prep and measure all ingredients for Pepper Chicken Tawa Bites.",
+          "timer_seconds": null
+        },
+        {
+          "step": 2,
+          "text": "Cook Pepper Chicken Tawa Bites until tender and aromatic, then adjust seasoning.",
+          "timer_seconds": 450
+        },
+        {
+          "step": 3,
+          "text": "Serve warm or portion cleanly for planned meals.",
+          "timer_seconds": null
+        }
+      ],
+      "ingredients": [
+        {
+          "ingredient_slug": "chicken_breast",
+          "quantity_base": 180,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "black_pepper",
+          "quantity_base": 4,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "lemons",
+          "quantity_base": 1,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "sunflower_oil",
+          "quantity_base": 10,
+          "is_optional": false
+        },
+        {
+          "ingredient_slug": "salt",
+          "quantity_base": 3,
+          "is_optional": false
+        }
+      ]
+    }
+  ]
+}

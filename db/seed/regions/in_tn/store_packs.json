@@ -1,0 +1,6574 @@
+{
+  "store_packs": [
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "all_purpose_flour",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "all_purpose_flour",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "all_purpose_flour",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "all_purpose_flour",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "almonds",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "almonds",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "almonds",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "almonds",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "amchur_powder",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "amchur_powder",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "amchur_powder",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "amchur_powder",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "amla_or_lime",
+      "pack_label": "Pack of 4",
+      "pack_quantity_base": 4,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "amla_or_lime",
+      "pack_label": "Pack of 6",
+      "pack_quantity_base": 6,
+      "price_minor_units": 5800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "amla_or_lime",
+      "pack_label": "Pack of 4",
+      "pack_quantity_base": 4,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "amla_or_lime",
+      "pack_label": "Pack of 6",
+      "pack_quantity_base": 6,
+      "price_minor_units": 5400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "apple_cider_vinegar",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "apple_cider_vinegar",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 6200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "apple_cider_vinegar",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "apple_cider_vinegar",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 5800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "apples",
+      "pack_label": "Pack of 4",
+      "pack_quantity_base": 4,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "apples",
+      "pack_label": "Pack of 6",
+      "pack_quantity_base": 6,
+      "price_minor_units": 5800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "apples",
+      "pack_label": "Pack of 4",
+      "pack_quantity_base": 4,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "apples",
+      "pack_label": "Pack of 6",
+      "pack_quantity_base": 6,
+      "price_minor_units": 5400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "asafoetida_hing",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "asafoetida_hing",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "asafoetida_hing",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "asafoetida_hing",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ash_gourd",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ash_gourd",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ash_gourd",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ash_gourd",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ash_gourd",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ash_gourd",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "baby_spinach",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "baby_spinach",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "baby_spinach",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "baby_spinach",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "baby_spinach",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "baby_spinach",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "bananas",
+      "pack_label": "Pack of 4",
+      "pack_quantity_base": 4,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "bananas",
+      "pack_label": "Pack of 6",
+      "pack_quantity_base": 6,
+      "price_minor_units": 5800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "bananas",
+      "pack_label": "Pack of 4",
+      "pack_quantity_base": 4,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "bananas",
+      "pack_label": "Pack of 6",
+      "pack_quantity_base": 6,
+      "price_minor_units": 5400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "basmati_rice",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "basmati_rice",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "basmati_rice",
+      "pack_label": "2kg Pack",
+      "pack_quantity_base": 2000,
+      "price_minor_units": 14400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "basmati_rice",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4000,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "basmati_rice",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "basmati_rice",
+      "pack_label": "2kg Pack",
+      "pack_quantity_base": 2000,
+      "price_minor_units": 13300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "bay_leaf",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "bay_leaf",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "bay_leaf",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "bay_leaf",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "beetroot",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "beetroot",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "beetroot",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "beetroot",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "beetroot",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "beetroot",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "bell_pepper_capsicum",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "bell_pepper_capsicum",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "bell_pepper_capsicum",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "bell_pepper_capsicum",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "bell_pepper_capsicum",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "bell_pepper_capsicum",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "besan",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "besan",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "besan",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "besan",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "biryani_masala",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "biryani_masala",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "biryani_masala",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "biryani_masala",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "black_pepper",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "black_pepper",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "black_pepper",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "black_pepper",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "bottle_gourd_lauki",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "bottle_gourd_lauki",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "bottle_gourd_lauki",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "bottle_gourd_lauki",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "bottle_gourd_lauki",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "bottle_gourd_lauki",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "broccoli",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "broccoli",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "broccoli",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "broccoli",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "broccoli",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "broccoli",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "brown_rice",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "brown_rice",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "brown_rice",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "brown_rice",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "butter",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "butter",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "butter",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "butter",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "buttermilk_chaas",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "buttermilk_chaas",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 6200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "buttermilk_chaas",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "buttermilk_chaas",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 5800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cabbage",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cabbage",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cabbage",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cabbage",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cabbage",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cabbage",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "canned_chickpeas",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "canned_chickpeas",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "canned_chickpeas",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "canned_chickpeas",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "canned_diced_tomatoes",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "canned_diced_tomatoes",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "canned_diced_tomatoes",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "canned_diced_tomatoes",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "canned_kidney_beans",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "canned_kidney_beans",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "canned_kidney_beans",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "canned_kidney_beans",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "carrots",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "carrots",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "carrots",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "carrots",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "carrots",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "carrots",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cashews",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cashews",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cashews",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cashews",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cauliflower",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cauliflower",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cauliflower",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cauliflower",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cauliflower",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cauliflower",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "chaat_masala",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "chaat_masala",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "chaat_masala",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "chaat_masala",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "chana_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "chana_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "chana_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "chana_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cheddar_cheese",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cheddar_cheese",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cheddar_cheese",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cheddar_cheese",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "chia_seeds",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "chia_seeds",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "chia_seeds",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "chia_seeds",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "chicken_breast",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 8000,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "chicken_breast",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 14600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "chicken_breast",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 27700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "chicken_breast",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 7400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "chicken_breast",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 13400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "chicken_breast",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 25500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "chicken_thigh_curry_cut",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 8000,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "chicken_thigh_curry_cut",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 14600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "chicken_thigh_curry_cut",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 27700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "chicken_thigh_curry_cut",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 7400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "chicken_thigh_curry_cut",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 13400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "chicken_thigh_curry_cut",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 25500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "chili_flakes",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "chili_flakes",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "chili_flakes",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "chili_flakes",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cinnamon_stick",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cinnamon_stick",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cinnamon_stick",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cinnamon_stick",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cloves",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cloves",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cloves",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cloves",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cluster_beans",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cluster_beans",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cluster_beans",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cluster_beans",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cluster_beans",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cluster_beans",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "coconut_grated_fresh",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "coconut_grated_fresh",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "coconut_grated_fresh",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "coconut_grated_fresh",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "coconut_grated_fresh",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "coconut_grated_fresh",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "coconut_milk_carton",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "coconut_milk_carton",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 6200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "coconut_milk_carton",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "coconut_milk_carton",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 5800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "coconut_oil",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 8300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "coconut_oil",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 15100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "coconut_oil",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "coconut_oil",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 13900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "coffee_filter_powder",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "coffee_filter_powder",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "coffee_filter_powder",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "coffee_filter_powder",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "coriander_leaves",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "coriander_leaves",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "coriander_leaves",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "coriander_leaves",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "coriander_leaves",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "coriander_leaves",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "coriander_powder",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "coriander_powder",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "coriander_powder",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "coriander_powder",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cornmeal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cornmeal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cornmeal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cornmeal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cucumber",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cucumber",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cucumber",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cucumber",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cucumber",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cucumber",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cumin_seeds",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "cumin_seeds",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cumin_seeds",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "cumin_seeds",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "curd_dahi",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "curd_dahi",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "curd_dahi",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "curd_dahi",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "curry_leaves",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "curry_leaves",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "curry_leaves",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "curry_leaves",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "curry_leaves",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "curry_leaves",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "curry_powder_madras",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "curry_powder_madras",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "curry_powder_madras",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "curry_powder_madras",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "dalia",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "dalia",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "dalia",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "dalia",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "drumstick_moringa",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "drumstick_moringa",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "drumstick_moringa",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "drumstick_moringa",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "drumstick_moringa",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "drumstick_moringa",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "dry_red_chilies",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "dry_red_chilies",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "dry_red_chilies",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "dry_red_chilies",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "edamame_frozen",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "edamame_frozen",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "edamame_frozen",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "edamame_frozen",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "eggplant_brinjal",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "eggplant_brinjal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "eggplant_brinjal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "eggplant_brinjal",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "eggplant_brinjal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "eggplant_brinjal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "eggs",
+      "pack_label": "Pack of 6",
+      "pack_quantity_base": 6,
+      "price_minor_units": 5000,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "eggs",
+      "pack_label": "Tray of 12",
+      "pack_quantity_base": 12,
+      "price_minor_units": 9400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "eggs",
+      "pack_label": "Tray of 30",
+      "pack_quantity_base": 30,
+      "price_minor_units": 21800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "eggs",
+      "pack_label": "Pack of 6",
+      "pack_quantity_base": 6,
+      "price_minor_units": 4600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "eggs",
+      "pack_label": "Tray of 12",
+      "pack_quantity_base": 12,
+      "price_minor_units": 8600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "eggs",
+      "pack_label": "Tray of 30",
+      "pack_quantity_base": 30,
+      "price_minor_units": 20200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "fennel_seeds",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "fennel_seeds",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "fennel_seeds",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "fennel_seeds",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "fenugreek_methi",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "fenugreek_methi",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "fenugreek_methi",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "fenugreek_methi",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "fenugreek_methi",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "fenugreek_methi",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "fenugreek_seeds",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "fenugreek_seeds",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "fenugreek_seeds",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "fenugreek_seeds",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "flax_seeds",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "flax_seeds",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "flax_seeds",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "flax_seeds",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "garam_masala",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "garam_masala",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "garam_masala",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "garam_masala",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "garlic",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "garlic",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "garlic",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "garlic",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "garlic",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "garlic",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "garlic_powder",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "garlic_powder",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "garlic_powder",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "garlic_powder",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ghee",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ghee",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 6200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ghee",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ghee",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 5800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ginger",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ginger",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ginger",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ginger",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ginger",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ginger",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "greek_yogurt",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "greek_yogurt",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "greek_yogurt",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "greek_yogurt",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "green_beans",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "green_beans",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "green_beans",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "green_beans",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "green_beans",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "green_beans",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "green_cardamom",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "green_cardamom",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "green_cardamom",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "green_cardamom",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "green_chili",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "green_chili",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "green_chili",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "green_chili",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "green_chili",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "green_chili",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "green_peas_frozen",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "green_peas_frozen",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "green_peas_frozen",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "green_peas_frozen",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "green_peas_frozen",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "green_peas_frozen",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ground_cinnamon",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ground_cinnamon",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ground_cinnamon",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ground_cinnamon",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "honey",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "honey",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "honey",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "honey",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "hummus",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "hummus",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "hummus",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "hummus",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "idiyappam_rice_flour",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "idiyappam_rice_flour",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "idiyappam_rice_flour",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "idiyappam_rice_flour",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "idli_dosa_batter",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "idli_dosa_batter",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "idli_dosa_batter",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "idli_dosa_batter",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "idli_rice",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "idli_rice",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "idli_rice",
+      "pack_label": "2kg Pack",
+      "pack_quantity_base": 2000,
+      "price_minor_units": 14400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "idli_rice",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4000,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "idli_rice",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "idli_rice",
+      "pack_label": "2kg Pack",
+      "pack_quantity_base": 2000,
+      "price_minor_units": 13300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ivy_gourd_tindora",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ivy_gourd_tindora",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ivy_gourd_tindora",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ivy_gourd_tindora",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ivy_gourd_tindora",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ivy_gourd_tindora",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "jaggery",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "jaggery",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "jaggery",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "jaggery",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "kabuli_chana",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "kabuli_chana",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "kabuli_chana",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "kabuli_chana",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "kala_chana",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "kala_chana",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "kala_chana",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "kala_chana",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "kasuri_methi",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "kasuri_methi",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "kasuri_methi",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "kasuri_methi",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ketchup",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ketchup",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ketchup",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ketchup",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "lemons",
+      "pack_label": "Pack of 4",
+      "pack_quantity_base": 4,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "lemons",
+      "pack_label": "Pack of 6",
+      "pack_quantity_base": 6,
+      "price_minor_units": 5800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "lemons",
+      "pack_label": "Pack of 4",
+      "pack_quantity_base": 4,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "lemons",
+      "pack_label": "Pack of 6",
+      "pack_quantity_base": 6,
+      "price_minor_units": 5400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mango_pickle",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mango_pickle",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mango_pickle",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mango_pickle",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "masoor_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "masoor_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "masoor_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "masoor_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mayonnaise",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mayonnaise",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mayonnaise",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mayonnaise",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "milk_fresh_pouch",
+      "pack_label": "500ml Pouch",
+      "pack_quantity_base": 500,
+      "price_minor_units": 2900,
+      "unopened_shelf_life_days": 2,
+      "opened_shelf_life_days": 2
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "milk_fresh_pouch",
+      "pack_label": "1L Pouch",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 5600,
+      "unopened_shelf_life_days": 2,
+      "opened_shelf_life_days": 2
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "milk_fresh_pouch",
+      "pack_label": "500ml Pouch",
+      "pack_quantity_base": 500,
+      "price_minor_units": 2700,
+      "unopened_shelf_life_days": 2,
+      "opened_shelf_life_days": 2
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "milk_fresh_pouch",
+      "pack_label": "1L Pouch",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 5200,
+      "unopened_shelf_life_days": 2,
+      "opened_shelf_life_days": 2
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "milk_uht",
+      "pack_label": "500ml Tetra",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4000,
+      "unopened_shelf_life_days": 90,
+      "opened_shelf_life_days": 4
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "milk_uht",
+      "pack_label": "1L Tetra",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7500,
+      "unopened_shelf_life_days": 90,
+      "opened_shelf_life_days": 4
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "milk_uht",
+      "pack_label": "500ml Tetra",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3600,
+      "unopened_shelf_life_days": 90,
+      "opened_shelf_life_days": 4
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "milk_uht",
+      "pack_label": "1L Tetra",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 6900,
+      "unopened_shelf_life_days": 90,
+      "opened_shelf_life_days": 4
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mint_leaves",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mint_leaves",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mint_leaves",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mint_leaves",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mint_leaves",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mint_leaves",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mixed_veggies_frozen",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mixed_veggies_frozen",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mixed_veggies_frozen",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mixed_veggies_frozen",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mixed_veggies_frozen",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mixed_veggies_frozen",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "moong_dal_yellow",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "moong_dal_yellow",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "moong_dal_yellow",
+      "pack_label": "2kg Pack",
+      "pack_quantity_base": 2000,
+      "price_minor_units": 14400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "moong_dal_yellow",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4000,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "moong_dal_yellow",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "moong_dal_yellow",
+      "pack_label": "2kg Pack",
+      "pack_quantity_base": 2000,
+      "price_minor_units": 13300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mozzarella_shredded",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mozzarella_shredded",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mozzarella_shredded",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mozzarella_shredded",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mushrooms",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mushrooms",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mushrooms",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mushrooms",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mushrooms",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mushrooms",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mustard_seeds",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "mustard_seeds",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mustard_seeds",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "mustard_seeds",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "okra_bhindi",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "okra_bhindi",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "okra_bhindi",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "okra_bhindi",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "okra_bhindi",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "okra_bhindi",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "olive_oil",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 8300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "olive_oil",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 15100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "olive_oil",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "olive_oil",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 13900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "onions",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "onions",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "onions",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "onions",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "onions",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "onions",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "oranges",
+      "pack_label": "Pack of 4",
+      "pack_quantity_base": 4,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "oranges",
+      "pack_label": "Pack of 6",
+      "pack_quantity_base": 6,
+      "price_minor_units": 5800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "oranges",
+      "pack_label": "Pack of 4",
+      "pack_quantity_base": 4,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "oranges",
+      "pack_label": "Pack of 6",
+      "pack_quantity_base": 6,
+      "price_minor_units": 5400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "paneer",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 5400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "paneer",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 9900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "paneer",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 18800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "paneer",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 5000,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "paneer",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 9100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "paneer",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 17300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "papad_urad",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "papad_urad",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "papad_urad",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "papad_urad",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "pasta_penne",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "pasta_penne",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "pasta_penne",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "pasta_penne",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "pav_bhaji_masala",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "pav_bhaji_masala",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "pav_bhaji_masala",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "pav_bhaji_masala",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "peanut_butter",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "peanut_butter",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "peanut_butter",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "peanut_butter",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "peanuts",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "peanuts",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "peanuts",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "peanuts",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "poha",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "poha",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "poha",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "poha",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "potatoes",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "potatoes",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "potatoes",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "potatoes",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "potatoes",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "potatoes",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "prawns_cleaned",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "prawns_cleaned",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "prawns_cleaned",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "prawns_cleaned",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "pumpkin_kaddu",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "pumpkin_kaddu",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "pumpkin_kaddu",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "pumpkin_kaddu",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "pumpkin_kaddu",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "pumpkin_kaddu",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "pumpkin_seeds",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "pumpkin_seeds",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "pumpkin_seeds",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "pumpkin_seeds",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "quinoa",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "quinoa",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "quinoa",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "quinoa",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "radish_mooli",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "radish_mooli",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "radish_mooli",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "radish_mooli",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "radish_mooli",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "radish_mooli",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ragi_flour",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ragi_flour",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ragi_flour",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ragi_flour",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "raisins",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "raisins",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "raisins",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "raisins",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "rajma",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "rajma",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "rajma",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "rajma",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "rasam_powder",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "rasam_powder",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "rasam_powder",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "rasam_powder",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "raw_banana_plantain",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "raw_banana_plantain",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "raw_banana_plantain",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "raw_banana_plantain",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "raw_banana_plantain",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "raw_banana_plantain",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "red_chili_powder",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "red_chili_powder",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "red_chili_powder",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "red_chili_powder",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "rice_flakes_murmura",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "rice_flakes_murmura",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "rice_flakes_murmura",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "rice_flakes_murmura",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ridge_gourd_turai",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ridge_gourd_turai",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "ridge_gourd_turai",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ridge_gourd_turai",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ridge_gourd_turai",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "ridge_gourd_turai",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "roasted_chana_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "roasted_chana_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "roasted_chana_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "roasted_chana_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "rohu_fish_fillet",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "rohu_fish_fillet",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "rohu_fish_fillet",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "rohu_fish_fillet",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "rolled_oats",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "rolled_oats",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 6800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "rolled_oats",
+      "pack_label": "2kg Pack",
+      "pack_quantity_base": 2000,
+      "price_minor_units": 12500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "rolled_oats",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "rolled_oats",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 6200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "rolled_oats",
+      "pack_label": "2kg Pack",
+      "pack_quantity_base": 2000,
+      "price_minor_units": 11500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "salt",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "salt",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "salt",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "salt",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sambar_powder",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sambar_powder",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sambar_powder",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sambar_powder",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "seer_fish_or_tilapia",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "seer_fish_or_tilapia",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "seer_fish_or_tilapia",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "seer_fish_or_tilapia",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sesame_gingelly_oil",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 8300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sesame_gingelly_oil",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 15100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sesame_gingelly_oil",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sesame_gingelly_oil",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 13900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sesame_seeds",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sesame_seeds",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sesame_seeds",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sesame_seeds",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sev_besan",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sev_besan",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sev_besan",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sev_besan",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "snake_gourd",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "snake_gourd",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "snake_gourd",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "snake_gourd",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "snake_gourd",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "snake_gourd",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sona_masoori_rice",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sona_masoori_rice",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sona_masoori_rice",
+      "pack_label": "2kg Pack",
+      "pack_quantity_base": 2000,
+      "price_minor_units": 14400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sona_masoori_rice",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4000,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sona_masoori_rice",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sona_masoori_rice",
+      "pack_label": "2kg Pack",
+      "pack_quantity_base": 2000,
+      "price_minor_units": 13300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "soy_milk_unsweetened",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "soy_milk_unsweetened",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 6200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "soy_milk_unsweetened",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "soy_milk_unsweetened",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 5800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "soy_sauce",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "soy_sauce",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 6200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "soy_sauce",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "soy_sauce",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 5800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "soya_chunks",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "soya_chunks",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "soya_chunks",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "soya_chunks",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "spinach_palak",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "spinach_palak",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "spinach_palak",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "spinach_palak",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "spinach_palak",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "spinach_palak",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sprouts_mix",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sprouts_mix",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sprouts_mix",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sprouts_mix",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sugar_white",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sugar_white",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sugar_white",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sugar_white",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "suji_rava",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "suji_rava",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "suji_rava",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "suji_rava",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sunflower_oil",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 8300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sunflower_oil",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 15100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sunflower_oil",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sunflower_oil",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 13900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sweet_corn_frozen",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sweet_corn_frozen",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sweet_corn_frozen",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sweet_corn_frozen",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sweet_corn_frozen",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sweet_corn_frozen",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sweet_potatoes",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sweet_potatoes",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "sweet_potatoes",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sweet_potatoes",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sweet_potatoes",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "sweet_potatoes",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "tamarind_paste",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "tamarind_paste",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "tamarind_paste",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "tamarind_paste",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "tea_leaves",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "tea_leaves",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "tea_leaves",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "tea_leaves",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "tofu_firm",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 5400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "tofu_firm",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 9900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "tofu_firm",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 18800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "tofu_firm",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 5000,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "tofu_firm",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 9100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "tofu_firm",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 17300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "tomato_sauce",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "tomato_sauce",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "tomato_sauce",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "tomato_sauce",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "tomatoes",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "tomatoes",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "tomatoes",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "tomatoes",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "tomatoes",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "tomatoes",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "toor_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "toor_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "toor_dal",
+      "pack_label": "2kg Pack",
+      "pack_quantity_base": 2000,
+      "price_minor_units": 14400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "toor_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4000,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "toor_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "toor_dal",
+      "pack_label": "2kg Pack",
+      "pack_quantity_base": 2000,
+      "price_minor_units": 13300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "turmeric_powder",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "turmeric_powder",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 8500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "turmeric_powder",
+      "pack_label": "100g Pack",
+      "pack_quantity_base": 100,
+      "price_minor_units": 4300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "turmeric_powder",
+      "pack_label": "200g Pack",
+      "pack_quantity_base": 200,
+      "price_minor_units": 7900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "urad_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "urad_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "urad_dal",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "urad_dal",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "vegetable_broth_carton",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 8300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "vegetable_broth_carton",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 15100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "vegetable_broth_carton",
+      "pack_label": "500ml Bottle",
+      "pack_quantity_base": 500,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "vegetable_broth_carton",
+      "pack_label": "1L Bottle",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 13900,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "vermicelli",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "vermicelli",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "vermicelli",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "vermicelli",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "walnuts",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "walnuts",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "walnuts",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "walnuts",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "whey_or_plant_protein",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "whey_or_plant_protein",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "whey_or_plant_protein",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "whey_or_plant_protein",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "whole_green_moong",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "whole_green_moong",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "whole_green_moong",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "whole_green_moong",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "whole_wheat_atta",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "whole_wheat_atta",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 6800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "whole_wheat_atta",
+      "pack_label": "2kg Pack",
+      "pack_quantity_base": 2000,
+      "price_minor_units": 12500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "whole_wheat_atta",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3400,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "whole_wheat_atta",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 6200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "whole_wheat_atta",
+      "pack_label": "2kg Pack",
+      "pack_quantity_base": 2000,
+      "price_minor_units": 11500,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "whole_wheat_bread",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "whole_wheat_bread",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 10600,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "whole_wheat_bread",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 5300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "whole_wheat_bread",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 9800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "zucchini",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2300,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "zucchini",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 4200,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "blinkit",
+      "ingredient_slug": "zucchini",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7700,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "zucchini",
+      "pack_label": "250g Pack",
+      "pack_quantity_base": 250,
+      "price_minor_units": 2100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "zucchini",
+      "pack_label": "500g Pack",
+      "pack_quantity_base": 500,
+      "price_minor_units": 3800,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    },
+    {
+      "store_slug": "reliance_mart",
+      "ingredient_slug": "zucchini",
+      "pack_label": "1kg Pack",
+      "pack_quantity_base": 1000,
+      "price_minor_units": 7100,
+      "unopened_shelf_life_days": null,
+      "opened_shelf_life_days": null
+    }
+  ]
+}
