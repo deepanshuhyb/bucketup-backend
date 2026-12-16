@@ -3,9 +3,9 @@
 - **Role:** backend
 - **Stack:** Rust, Axum, Tokio, SQLx, PostgreSQL, Serde, ts-rs
 - **Companion Repo:** https://github.com/deepanshuhyb/bucketup-web
-- **Current Milestone:** M2
-- **Latest Iteration:** IT-004
-- **Last Updated:** 2026-12-17 00:42
+- **Current Milestone:** M3
+- **Latest Iteration:** IT-005
+- **Last Updated:** 2026-12-17 00:46
 
 ---
 
@@ -35,7 +35,8 @@
 - `python3 db/seed/scripts/validate_seed.py` — validate seed integrity
 - `cargo run --bin seed` — load regional seed data
 - `./scripts/sync-types.sh` — regenerate `ts-rs` bindings and sync to `bucketup-web`
-- `cargo test` — run unit & binding export tests
+- `cargo test` — run unit, rate-limit & binding export tests
+- `docker build -t bucketup-backend .` — multi-stage release container (`fly.toml` ready)
 <!-- SNAPSHOT_MODULES_END -->
 
 ---
@@ -43,6 +44,12 @@
 ## Iteration Log
 
 <!-- ITERATION_LOG_START -->
+### [IT-005] 2026-12-17 00:46 · `major` · `M3` — Add production Dockerfile, Fly.io config, and per-IP rate limiting on /plan/*
+- **Summary:** Added multi-stage Rust release Dockerfile, fly.toml with /api/v1/health checks, and an in-memory per-IP token-bucket rate limiter (60 req/min) on /api/v1/plan/generate and /api/v1/plan/swap.
+- **Files:** `Dockerfile`, `fly.toml`, `src/rate_limit.rs`, `src/lib.rs`, `src/routes/mod.rs`
+- **Cross-Repo Impact:** None (existing /plan/* contracts unchanged; returns 429 rate_limited on burst).
+- **Verification:** cargo test --no-fail-fast (44 passed), cargo build --release (succeeded)
+
 ### [IT-004] 2026-12-17 00:42 · `minor` · `M2` — Add GET /api/v1/ingredients endpoint for frontend blacklist search
 - **Summary:** Added list_regional_ingredients query, RegionalIngredientsResponse DTO with ts-rs export, and GET /api/v1/ingredients route so the Setup Wizard Never-Suggest search queries real regional catalog items.
 - **Files:** `src/db/mod.rs`, `src/dto/mod.rs`, `src/routes/mod.rs`, `bindings/RegionalIngredientsResponse.ts`

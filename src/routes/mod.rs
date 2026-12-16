@@ -1,7 +1,8 @@
-use std::collections::BTreeMap;
+use std::{collections::BTreeMap, time::Duration};
 
 use axum::{
     extract::{Query, State},
+    middleware,
     routing::{get, post},
     Json, Router,
 };
@@ -17,6 +18,7 @@ use crate::{
         RegionsResponse, StoreDto, SwapPlanRequest,
     },
     error::ApiError,
+    rate_limit::{rate_limit_middleware, RateLimiter},
     solver::{self, types::CatalogSnapshot},
 };
 
@@ -31,13 +33,22 @@ pub struct PantryQuery {
 }
 
 pub fn build_router(state: AppState) -> Router {
+    let limiter = RateLimiter::new(60, Duration::from_secs(60));
+
+    let plan_routes = Router::new()
+        .route("/api/v1/plan/generate", post(generate_plan))
+        .route("/api/v1/plan/swap", post(swap_plan))
+        .route_layer(middleware::from_fn_with_state(
+            limiter,
+            rate_limit_middleware,
+        ));
+
     Router::new()
         .route("/api/v1/health", get(health))
         .route("/api/v1/regions", get(get_regions))
         .route("/api/v1/pantry-staples", get(get_pantry_staples))
         .route("/api/v1/ingredients", get(get_regional_ingredients))
-        .route("/api/v1/plan/generate", post(generate_plan))
-        .route("/api/v1/plan/swap", post(swap_plan))
+        .merge(plan_routes)
         .with_state(state)
 }
 
