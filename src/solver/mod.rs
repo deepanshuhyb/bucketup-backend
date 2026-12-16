@@ -15,7 +15,7 @@ use crate::{
     dto::{
         Appliance, DayMealScheduleDto, GeneratePlanRequest, LockedMealDto, MacroScoreboardDto,
         MealSlot, PlanResponse, PlannedMealDto, RecipeDetailDto, RecipeIngredientLineDto,
-        SwapPlanRequest,
+        RefreshWeekRequest, RollingWeekSummaryDto, RunItBackRequest, SwapPlanRequest,
     },
     error::ApiError,
     solver::{
@@ -49,13 +49,128 @@ pub fn solve_plan(
 
     let excluded_for_slot: BTreeMap<(i32, MealSlot), BTreeSet<Uuid>> = BTreeMap::new();
 
-    run_pipeline(
+    let mut resp = run_pipeline(
         catalog,
         req,
         &price_overrides,
         &locked_map,
         &excluded_for_slot,
+    )?;
+
+    if req.days >= 15 {
+        let total_weeks = ((req.days + 6) / 7).max(2);
+        let trip1_cost = resp.trips.first().map(|t| t.subtotal_minor_units).unwrap_or(0);
+        let remaining_budget = (req.budget_minor_units - trip1_cost).max(0);
+        let restock_reserve: i32 = resp.trips.iter().skip(1).map(|t| t.subtotal_minor_units).sum();
+        resp.rolling_summary = Some(RollingWeekSummaryDto {
+            is_rolling_plan: true,
+            active_week_number: 1,
+            total_weeks,
+            remaining_budget_minor_units: remaining_budget,
+            projected_restock_reserve_minor_units: restock_reserve,
+            next_refresh_day: Some(8),
+        });
+    }
+
+    Ok(resp)
+}
+
+/// V2 "Run It Back": repeats previous week's plan with fresh catalog prices and
+/// deterministically shuffles ~shuffle_ratio (e.g. 0.30 = 30%) of meals to avoid fatigue.
+pub fn run_it_back_plan(
+    catalog: &CatalogSnapshot,
+    rib_req: &RunItBackRequest,
+) -> Result<PlanResponse, ApiError> {
+    let mut req = rib_req.constraints.clone();
+    validate_request(&req)?;
+
+    let mut price_overrides: BTreeMap<Uuid, i32> = req
+        .price_overrides
+        .iter()
+        .map(|o| (o.store_pack_id, o.price_minor_units))
+        .collect();
+    for ov in &rib_req.price_overrides {
+        price_overrides.insert(ov.store_pack_id, ov.price_minor_units);
+    }
+
+    let ratio = rib_req.shuffle_ratio.clamp(0.0, 1.0);
+    let total = rib_req.previous_plan_meals.len();
+    let shuffle_count = ((total as f64) * ratio).round() as usize;
+
+    let mut locked_map: BTreeMap<(i32, MealSlot), LockedMealDto> = BTreeMap::new();
+    let mut excluded_for_slot: BTreeMap<(i32, MealSlot), BTreeSet<Uuid>> = BTreeMap::new();
+
+    if shuffle_count == 0 {
+        for m in &rib_req.previous_plan_meals {
+            locked_map.insert((m.day, m.meal_slot), m.clone());
+        }
+    } else {
+        // Spread shuffled slots evenly across the plan
+        let stride = (total / shuffle_count.max(1)).max(1);
+        let mut shuffled = 0usize;
+        for (idx, m) in rib_req.previous_plan_meals.iter().enumerate() {
+            if shuffled < shuffle_count && idx % stride == 0 {
+                excluded_for_slot
+                    .entry((m.day, m.meal_slot))
+                    .or_default()
+                    .insert(m.recipe_id);
+                shuffled += 1;
+            } else {
+                locked_map.insert((m.day, m.meal_slot), m.clone());
+            }
+        }
+    }
+
+    req.locked_meals = locked_map.values().cloned().collect();
+    run_pipeline(
+        catalog,
+        &req,
+        &price_overrides,
+        &locked_map,
+        &excluded_for_slot,
     )
+}
+
+/// V2 Rolling Weekly Refresh: generates the next 7-day menu using remaining budget,
+/// updated catalog prices, and user-confirmed fridge leftovers.
+pub fn refresh_week_plan(
+    catalog: &CatalogSnapshot,
+    ref_req: &RefreshWeekRequest,
+) -> Result<PlanResponse, ApiError> {
+    let total_days = ref_req.constraints.days;
+    let total_weeks = ((total_days + 6) / 7).max(2);
+    let week_num = ref_req.week_number.clamp(2, total_weeks);
+    let start_day_offset = (week_num - 1) * 7;
+    let remaining_days = (total_days - start_day_offset).clamp(1, 7);
+
+    let mut week_req = ref_req.constraints.clone();
+    week_req.days = remaining_days;
+    week_req.budget_minor_units = ref_req.remaining_budget_minor_units.max(1);
+    week_req.carryover_inventory = ref_req.carryover_inventory.clone();
+    if !ref_req.price_overrides.is_empty() {
+        week_req.price_overrides = ref_req.price_overrides.clone();
+    }
+    week_req.locked_meals.clear();
+
+    let mut resp = solve_plan(catalog, &week_req)?;
+    let week_cost = resp.scoreboard.total_cost_minor_units;
+    let next_remaining = (ref_req.remaining_budget_minor_units - week_cost).max(0);
+    let next_refresh_day = if week_num < total_weeks {
+        Some(week_num * 7 + 1)
+    } else {
+        None
+    };
+
+    resp.rolling_summary = Some(RollingWeekSummaryDto {
+        is_rolling_plan: true,
+        active_week_number: week_num,
+        total_weeks,
+        remaining_budget_minor_units: next_remaining,
+        projected_restock_reserve_minor_units: next_remaining,
+        next_refresh_day,
+    });
+
+    Ok(resp)
 }
 
 pub fn swap_plan(
@@ -200,6 +315,7 @@ fn run_pipeline(
         pantry_used_items: agg.pantry_used_items,
         budget_reality_check: reality,
         warnings,
+        rolling_summary: None,
     })
 }
 
@@ -355,8 +471,8 @@ mod tests {
     use super::*;
     use crate::{
         dto::{
-            BaseUnit, DietType, DisplayUnitSystem, IngredientCategory, MacroGoal, PriceOverrideDto,
-            RecipeStepDto, StorageType, SwapTargetDto,
+            BaseUnit, CarryoverItemDto, DietType, DisplayUnitSystem, IngredientCategory,
+            MacroGoal, PriceOverrideDto, RecipeStepDto, StorageType, SwapTargetDto,
         },
         solver::types::{
             CatalogIngredient, CatalogPack, CatalogRecipe, CatalogRecipeIngredient,
@@ -576,6 +692,7 @@ mod tests {
             cook_once_eat_twice: false,
             price_overrides: vec![],
             locked_meals: vec![],
+            carryover_inventory: vec![],
         }
     }
 
@@ -785,10 +902,72 @@ mod tests {
         let elapsed = start.elapsed();
 
         assert_eq!(plan.days.len(), 30);
+        assert!(plan.rolling_summary.as_ref().map(|r| r.is_rolling_plan).unwrap_or(false));
         assert!(
             elapsed.as_millis() < 200,
             "30-day solver took {:?}, exceeding 200ms target",
             elapsed
         );
+    }
+
+    #[test]
+    fn test_clear_my_fridge_carryover_reduces_trip1_spend() {
+        let cat = sample_catalog();
+        let req_plain = base_request(7, true);
+        let plan_plain = solve_plan(&cat, &req_plain).unwrap();
+
+        let mut req_carry = req_plain.clone();
+        // Provide 2000g Potatoes + 2000g Rolled Oats already in fridge/pantry carryover
+        req_carry.carryover_inventory = vec![
+            CarryoverItemDto { ingredient_id: uid(5), quantity_base: 2000 },
+            CarryoverItemDto { ingredient_id: uid(1), quantity_base: 2000 },
+        ];
+        let plan_carry = solve_plan(&cat, &req_carry).unwrap();
+        assert!(plan_carry.scoreboard.total_cost_minor_units < plan_plain.scoreboard.total_cost_minor_units);
+    }
+
+    #[test]
+    fn test_run_it_back_shuffles_subset_and_refresh_week_runs() {
+        let cat = sample_catalog();
+        let mut req = base_request(14, true);
+        req.budget_minor_units = 400_000;
+        let plan = solve_plan(&cat, &req).unwrap();
+
+        let prev_meals: Vec<LockedMealDto> = plan
+            .days
+            .iter()
+            .flat_map(|d| &d.meals)
+            .map(|m| LockedMealDto {
+                day: m.day,
+                meal_slot: m.meal_slot,
+                recipe_id: m.recipe_id,
+            })
+            .collect();
+
+        let rib = run_it_back_plan(
+            &cat,
+            &RunItBackRequest {
+                constraints: req.clone(),
+                previous_plan_meals: prev_meals,
+                shuffle_ratio: 0.30,
+                price_overrides: vec![],
+            },
+        )
+        .unwrap();
+        assert_eq!(rib.days.len(), 14);
+
+        let refreshed = refresh_week_plan(
+            &cat,
+            &RefreshWeekRequest {
+                constraints: req,
+                week_number: 2,
+                remaining_budget_minor_units: 200_000,
+                carryover_inventory: vec![],
+                price_overrides: vec![],
+            },
+        )
+        .unwrap();
+        assert_eq!(refreshed.days.len(), 7);
+        assert_eq!(refreshed.rolling_summary.unwrap().active_week_number, 2);
     }
 }

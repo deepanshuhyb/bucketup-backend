@@ -3,9 +3,9 @@
 - **Role:** backend
 - **Stack:** Rust, Axum, Tokio, SQLx, PostgreSQL, Serde, ts-rs
 - **Companion Repo:** https://github.com/deepanshuhyb/bucketup-web
-- **Current Milestone:** M3
-- **Latest Iteration:** IT-005
-- **Last Updated:** 2026-12-17 00:46
+- **Current Milestone:** M4
+- **Latest Iteration:** IT-006
+- **Last Updated:** 2026-12-17 00:53
 
 ---
 
@@ -24,9 +24,11 @@
 - `GET /api/v1/health` — liveness + PostgreSQL ping
 - `GET /api/v1/regions` — active regions & nested stores
 - `GET /api/v1/pantry-staples?region_id=...` — regional pantry staples
-- `GET /api/v1/ingredients?region_id=...` — all regional ingredients for blacklist search
-- `POST /api/v1/plan/generate` — deterministic meal + trip-split grocery solver (<20ms)
-- `POST /api/v1/plan/swap` — locked-meal preserving 1-tap dish/ingredient swap (<10ms)
+- `GET /api/v1/ingredients?region_id=...` — all regional ingredients for blacklist & Clear My Fridge search
+- `POST /api/v1/plan/generate` — deterministic meal + trip-split solver (supports `carryover_inventory` & `rolling_summary`)
+- `POST /api/v1/plan/swap` — locked-meal preserving 1-tap swap
+- `POST /api/v1/plan/run-it-back` — repeat previous week with configurable dish shuffle ratio
+- `POST /api/v1/plan/refresh-week` — rolling Week 2+ refresh for 15–30 day plans
 <!-- SNAPSHOT_CONTRACTS_END -->
 
 ### Run, Build & Test Commands
@@ -44,6 +46,12 @@
 ## Iteration Log
 
 <!-- ITERATION_LOG_START -->
+### [IT-006] 2026-12-17 00:53 · `major` · `M4` — Add price-sync staging pipeline, Clear My Fridge carryover, Run It Back, and Rolling Week APIs
+- **Summary:** Added 0002_price_sync.sql (price_sync_runs, price_staging), src/bin/price_sync.rs with >50%/zero/null anomaly guardrails, Clear My Fridge carryover prioritization & Trip 1 deduction, and POST /api/v1/plan/run-it-back + /plan/refresh-week endpoints.
+- **Files:** `db/migrations/0002_price_sync.sql`, `src/bin/price_sync.rs`, `src/dto/mod.rs`, `src/solver/selector.rs`, `src/solver/aggregator.rs`, `src/solver/mod.rs`, `src/routes/mod.rs`
+- **Cross-Repo Impact:** Synced 39 TypeScript binding files (CarryoverItemDto, RunItBackRequest, RefreshWeekRequest, RollingWeekSummaryDto) to bucketup-web/src/types/generated/.
+- **Verification:** cargo run --bin migrate (applied), cargo run --bin price_sync -- --dry-run (2390 packs checked, 0 anomalies), cargo test --no-fail-fast (50 lib + 1 price_sync = 51 passed)
+
 ### [IT-005] 2026-12-17 00:46 · `major` · `M3` — Add production Dockerfile, Fly.io config, and per-IP rate limiting on /plan/*
 - **Summary:** Added multi-stage Rust release Dockerfile, fly.toml with /api/v1/health checks, and an in-memory per-IP token-bucket rate limiter (60 req/min) on /api/v1/plan/generate and /api/v1/plan/swap.
 - **Files:** `Dockerfile`, `fly.toml`, `src/rate_limit.rs`, `src/lib.rs`, `src/routes/mod.rs`

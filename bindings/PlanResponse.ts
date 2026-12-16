@@ -4,6 +4,7 @@ import type { DayMealScheduleDto } from "./DayMealScheduleDto";
 import type { DisplayUnitSystem } from "./DisplayUnitSystem";
 import type { MacroScoreboardDto } from "./MacroScoreboardDto";
 import type { PantryStapleDto } from "./PantryStapleDto";
+import type { RollingWeekSummaryDto } from "./RollingWeekSummaryDto";
 import type { ShoppingTripDto } from "./ShoppingTripDto";
 
-export type PlanResponse = { currency_code: string, display_unit_system: DisplayUnitSystem, scoreboard: MacroScoreboardDto, trips: Array<ShoppingTripDto>, days: Array<DayMealScheduleDto>, pantry_used_items: Array<PantryStapleDto>, budget_reality_check: BudgetRealityCheckDto, warnings: Array<string>, };
+export type PlanResponse = { currency_code: string, display_unit_system: DisplayUnitSystem, scoreboard: MacroScoreboardDto, trips: Array<ShoppingTripDto>, days: Array<DayMealScheduleDto>, pantry_used_items: Array<PantryStapleDto>, budget_reality_check: BudgetRealityCheckDto, warnings: Array<string>, rolling_summary: RollingWeekSummaryDto | null, };

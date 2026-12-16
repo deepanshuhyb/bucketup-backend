@@ -66,6 +66,26 @@ pub fn aggregate_trips(
         }
     }
 
+    // Subtract "Clear My Fridge" carryover inventory from Trip 1 first (or bulk totals)
+    let mut carryover_map: BTreeMap<Uuid, i32> = BTreeMap::new();
+    for item in &req.carryover_inventory {
+        if item.quantity_base > 0 {
+            *carryover_map.entry(item.ingredient_id).or_insert(0) += item.quantity_base;
+        }
+    }
+
+    // Deduct carryover from Trip 1 perishable usage first, then bulk totals
+    for (&(t_idx, ing_id), entry) in &mut usage_per_trip {
+        if t_idx == 1 {
+            if let Some(avail) = carryover_map.get_mut(&ing_id) {
+                let deduct = (*avail).min(entry.0);
+                entry.0 -= deduct;
+                *avail -= deduct;
+            }
+        }
+    }
+    usage_per_trip.retain(|_, v| v.0 > 0);
+
     // Identify bulk staples (pantry storage and effective shelf life >= total plan days)
     let mut bulk_totals: BTreeMap<Uuid, i32> = BTreeMap::new();
     let mut is_bulk_map: BTreeMap<Uuid, bool> = BTreeMap::new();
@@ -86,6 +106,14 @@ pub fn aggregate_trips(
             *bulk_totals.entry(ing_id).or_insert(0) += qty;
         }
     }
+    for (ing_id, total_req) in &mut bulk_totals {
+        if let Some(avail) = carryover_map.get_mut(ing_id) {
+            let deduct = (*avail).min(*total_req);
+            *total_req -= deduct;
+            *avail -= deduct;
+        }
+    }
+    bulk_totals.retain(|_, qty| *qty > 0);
 
     // Pack bulk items once on Trip 1
     let mut trip1_bulk_items: Vec<TripGroceryItemDto> = Vec::new();

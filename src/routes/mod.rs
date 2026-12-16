@@ -14,8 +14,8 @@ use crate::{
     db,
     dto::{
         BaseUnit, DisplayUnitSystem, GeneratePlanRequest, HealthResponse, IngredientCategory,
-        PantryStapleDto, PantryStaplesResponse, PlanResponse, RegionDto, RegionalIngredientsResponse,
-        RegionsResponse, StoreDto, SwapPlanRequest,
+        PantryStapleDto, PantryStaplesResponse, PlanResponse, RefreshWeekRequest, RegionDto,
+        RegionalIngredientsResponse, RegionsResponse, RunItBackRequest, StoreDto, SwapPlanRequest,
     },
     error::ApiError,
     rate_limit::{rate_limit_middleware, RateLimiter},
@@ -38,6 +38,8 @@ pub fn build_router(state: AppState) -> Router {
     let plan_routes = Router::new()
         .route("/api/v1/plan/generate", post(generate_plan))
         .route("/api/v1/plan/swap", post(swap_plan))
+        .route("/api/v1/plan/run-it-back", post(run_it_back))
+        .route("/api/v1/plan/refresh-week", post(refresh_week))
         .route_layer(middleware::from_fn_with_state(
             limiter,
             rate_limit_middleware,
@@ -194,6 +196,50 @@ async fn swap_plan(
 
     let snapshot = CatalogSnapshot::from_loaded(loaded);
     let plan = solver::swap_plan(&snapshot, &payload)?;
+    Ok(Json(plan))
+}
+
+async fn run_it_back(
+    State(state): State<AppState>,
+    Json(payload): Json<RunItBackRequest>,
+) -> Result<Json<PlanResponse>, ApiError> {
+    let loaded = db::load_region_catalog(
+        &state.pool,
+        payload.constraints.region_id,
+        payload.constraints.store_id,
+    )
+    .await?
+    .ok_or_else(|| {
+        ApiError::NotFound(format!(
+            "Active region {} or store {} not found",
+            payload.constraints.region_id, payload.constraints.store_id
+        ))
+    })?;
+
+    let snapshot = CatalogSnapshot::from_loaded(loaded);
+    let plan = solver::run_it_back_plan(&snapshot, &payload)?;
+    Ok(Json(plan))
+}
+
+async fn refresh_week(
+    State(state): State<AppState>,
+    Json(payload): Json<RefreshWeekRequest>,
+) -> Result<Json<PlanResponse>, ApiError> {
+    let loaded = db::load_region_catalog(
+        &state.pool,
+        payload.constraints.region_id,
+        payload.constraints.store_id,
+    )
+    .await?
+    .ok_or_else(|| {
+        ApiError::NotFound(format!(
+            "Active region {} or store {} not found",
+            payload.constraints.region_id, payload.constraints.store_id
+        ))
+    })?;
+
+    let snapshot = CatalogSnapshot::from_loaded(loaded);
+    let plan = solver::refresh_week_plan(&snapshot, &payload)?;
     Ok(Json(plan))
 }
 

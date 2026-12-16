@@ -171,6 +171,14 @@ pub struct LockedMealDto {
 #[derive(Debug, Clone, Serialize, Deserialize, TS)]
 #[serde(rename_all = "snake_case")]
 #[ts(export)]
+pub struct CarryoverItemDto {
+    pub ingredient_id: Uuid,
+    pub quantity_base: i32,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, TS)]
+#[serde(rename_all = "snake_case")]
+#[ts(export)]
 pub struct GeneratePlanRequest {
     pub budget_minor_units: i32,
     pub people: i32,
@@ -190,6 +198,44 @@ pub struct GeneratePlanRequest {
     pub price_overrides: Vec<PriceOverrideDto>,
     #[serde(default)]
     pub locked_meals: Vec<LockedMealDto>,
+    #[serde(default)]
+    pub carryover_inventory: Vec<CarryoverItemDto>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, TS)]
+#[serde(rename_all = "snake_case")]
+#[ts(export)]
+pub struct RunItBackRequest {
+    pub constraints: GeneratePlanRequest,
+    pub previous_plan_meals: Vec<LockedMealDto>,
+    pub shuffle_ratio: f64,
+    #[serde(default)]
+    pub price_overrides: Vec<PriceOverrideDto>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, TS)]
+#[serde(rename_all = "snake_case")]
+#[ts(export)]
+pub struct RefreshWeekRequest {
+    pub constraints: GeneratePlanRequest,
+    pub week_number: i32,
+    pub remaining_budget_minor_units: i32,
+    #[serde(default)]
+    pub carryover_inventory: Vec<CarryoverItemDto>,
+    #[serde(default)]
+    pub price_overrides: Vec<PriceOverrideDto>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, TS)]
+#[serde(rename_all = "snake_case")]
+#[ts(export)]
+pub struct RollingWeekSummaryDto {
+    pub is_rolling_plan: bool,
+    pub active_week_number: i32,
+    pub total_weeks: i32,
+    pub remaining_budget_minor_units: i32,
+    pub projected_restock_reserve_minor_units: i32,
+    pub next_refresh_day: Option<i32>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize, TS)]
@@ -373,4 +419,5 @@ pub struct PlanResponse {
     pub pantry_used_items: Vec<PantryStapleDto>,
     pub budget_reality_check: BudgetRealityCheckDto,
     pub warnings: Vec<String>,
+    pub rolling_summary: Option<RollingWeekSummaryDto>,
 }
