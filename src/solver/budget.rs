@@ -3,13 +3,14 @@ use std::collections::{BTreeMap, BTreeSet};
 use uuid::Uuid;
 
 use crate::{
-    dto::{BudgetRealityCheckDto, DietType, GeneratePlanRequest, SuggestedSwapDto},
+    dto::{BudgetRealityCheckDto, DietType, GeneratePlanRequest, MealSlot, SuggestedSwapDto},
     solver::{
         aggregator::{aggregate_trips, AggregationOutput},
         types::{CatalogRecipe, CatalogSnapshot, MealAssignment, ShoppingWindow},
     },
 };
 
+#[allow(clippy::too_many_arguments)]
 pub fn optimize_for_budget(
     windows: &[ShoppingWindow],
     meals: &mut Vec<MealAssignment>,
@@ -17,6 +18,7 @@ pub fn optimize_for_budget(
     catalog: &CatalogSnapshot,
     req: &GeneratePlanRequest,
     price_overrides: &BTreeMap<Uuid, i32>,
+    excluded_for_slot: &BTreeMap<(i32, MealSlot), BTreeSet<Uuid>>,
     plan_month: i32,
 ) -> (AggregationOutput, BudgetRealityCheckDto) {
     let mut agg = aggregate_trips(windows, meals, catalog, req, price_overrides, plan_month);
@@ -62,16 +64,36 @@ pub fn optimize_for_budget(
             let was_batch = meals[idx].is_batch_cooked;
             let day = meals[idx].day;
 
+            let slot_excludes = excluded_for_slot.get(&(day, slot));
+            // Track current usage counts and neighbors so cost reduction keeps meal variety
+            let mut usage_counts: BTreeMap<Uuid, usize> = BTreeMap::new();
+            for m in meals.iter() {
+                *usage_counts.entry(m.recipe_id).or_insert(0) += 1;
+            }
+            let prev_same_slot = meals
+                .iter()
+                .find(|m| m.day == day - 1 && m.meal_slot == slot)
+                .map(|m| m.recipe_id);
+
             let mut cheaper_candidates: Vec<&CatalogRecipe> = eligible_ids
                 .iter()
                 .filter_map(|id| catalog.recipes.get(id))
                 .filter(|r| r.meal_slot == slot && r.id != orig_recipe_id)
+                .filter(|r| prev_same_slot != Some(r.id))
+                .filter(|r| {
+                    slot_excludes
+                        .map(|ex| !ex.contains(&r.id))
+                        .unwrap_or(true)
+                })
                 .filter(|r| (r.estimated_cost_per_serving_minor * (orig_servings as f64)) < current_est_cost)
                 .collect();
 
             cheaper_candidates.sort_by(|a, b| {
-                a.estimated_cost_per_serving_minor
-                    .total_cmp(&b.estimated_cost_per_serving_minor)
+                let score_a = a.estimated_cost_per_serving_minor
+                    + (*usage_counts.get(&a.id).unwrap_or(&0) as f64) * 400.0;
+                let score_b = b.estimated_cost_per_serving_minor
+                    + (*usage_counts.get(&b.id).unwrap_or(&0) as f64) * 400.0;
+                score_a.total_cmp(&score_b)
             });
 
             for cand in cheaper_candidates.into_iter().take(3) {

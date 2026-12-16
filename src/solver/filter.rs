@@ -54,29 +54,13 @@ pub fn chilled_or_ambient_days(ing: &CatalogIngredient, has_fridge: bool) -> i32
     }
 }
 
-/// Safety guard: without a fridge, batch-cooked leftovers stored overnight are only allowed
-/// if every required ingredient has ambient shelf life >= 2 days.
+/// Safety guard: cooked overnight leftovers ("Cook Once, Eat Twice") require a refrigerator.
 pub fn is_batch_safe(
     recipe: &CatalogRecipe,
-    catalog: &CatalogSnapshot,
+    _catalog: &CatalogSnapshot,
     has_fridge: bool,
 ) -> bool {
-    if !recipe.batch_friendly {
-        return false;
-    }
-    if has_fridge {
-        return true;
-    }
-    recipe.ingredients.iter().all(|line| {
-        if line.is_optional {
-            return true;
-        }
-        catalog
-            .ingredients
-            .get(&line.ingredient_id)
-            .map(|ing| ing.shelf_life_ambient_days >= 2)
-            .unwrap_or(false)
-    })
+    recipe.batch_friendly && has_fridge
 }
 
 pub struct FilterResult {

@@ -132,9 +132,15 @@ pub fn compute_storage_tip(
             use_by_day,
             freeze_day: Some(window_start_day),
         })
-    } else {
+    } else if has_fridge {
         Some(StorageTipDto {
             message: format!("Keep chilled · Best used by Day {}", use_by_day),
+            use_by_day,
+            freeze_day: None,
+        })
+    } else {
+        Some(StorageTipDto {
+            message: format!("No fridge · Keep cool & use by Day {}", use_by_day),
             use_by_day,
             freeze_day: None,
         })

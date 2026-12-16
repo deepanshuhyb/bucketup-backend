@@ -23,11 +23,28 @@ use crate::{
         budget::optimize_for_budget,
         chunker::build_shopping_windows,
         filter::filter_recipes,
-        selector::{meal_key, select_window_meals},
+        selector::{meal_key, select_window_meals, slots_for_meals_per_day},
         spoilage::sequence_window_spoilage_first,
         types::{CatalogSnapshot, MealAssignment, ShoppingWindow},
     },
 };
+
+fn attach_rolling_summary_if_needed(resp: &mut PlanResponse, req: &GeneratePlanRequest) {
+    if req.days >= 15 && resp.rolling_summary.is_none() {
+        let total_weeks = ((req.days + 6) / 7).max(2);
+        let trip1_cost = resp.trips.first().map(|t| t.subtotal_minor_units).unwrap_or(0);
+        let remaining_budget = (req.budget_minor_units - trip1_cost).max(0);
+        let restock_reserve: i32 = resp.trips.iter().skip(1).map(|t| t.subtotal_minor_units).sum();
+        resp.rolling_summary = Some(RollingWeekSummaryDto {
+            is_rolling_plan: true,
+            active_week_number: 1,
+            total_weeks,
+            remaining_budget_minor_units: remaining_budget,
+            projected_restock_reserve_minor_units: restock_reserve,
+            next_refresh_day: Some(8),
+        });
+    }
+}
 
 pub fn solve_plan(
     catalog: &CatalogSnapshot,
@@ -47,6 +64,11 @@ pub fn solve_plan(
         .cloned()
         .map(|m| ((m.day, m.meal_slot), m))
         .collect();
+    let user_locked_keys: BTreeSet<String> = req
+        .locked_meals
+        .iter()
+        .map(|m| meal_key(m.day, m.meal_slot))
+        .collect();
 
     let excluded_for_slot: BTreeMap<(i32, MealSlot), BTreeSet<Uuid>> = BTreeMap::new();
 
@@ -55,23 +77,11 @@ pub fn solve_plan(
         req,
         &price_overrides,
         &locked_map,
+        &user_locked_keys,
         &excluded_for_slot,
     )?;
 
-    if req.days >= 15 {
-        let total_weeks = ((req.days + 6) / 7).max(2);
-        let trip1_cost = resp.trips.first().map(|t| t.subtotal_minor_units).unwrap_or(0);
-        let remaining_budget = (req.budget_minor_units - trip1_cost).max(0);
-        let restock_reserve: i32 = resp.trips.iter().skip(1).map(|t| t.subtotal_minor_units).sum();
-        resp.rolling_summary = Some(RollingWeekSummaryDto {
-            is_rolling_plan: true,
-            active_week_number: 1,
-            total_weeks,
-            remaining_budget_minor_units: remaining_budget,
-            projected_restock_reserve_minor_units: restock_reserve,
-            next_refresh_day: Some(8),
-        });
-    }
+    attach_rolling_summary_if_needed(&mut resp, req);
 
     Ok(resp)
 }
@@ -122,14 +132,18 @@ pub fn run_it_back_plan(
         }
     }
 
+    let user_locked_keys: BTreeSet<String> = BTreeSet::new();
     req.locked_meals = locked_map.values().cloned().collect();
-    run_pipeline(
+    let mut resp = run_pipeline(
         catalog,
         &req,
         &price_overrides,
         &locked_map,
+        &user_locked_keys,
         &excluded_for_slot,
-    )
+    )?;
+    attach_rolling_summary_if_needed(&mut resp, &req);
+    Ok(resp)
 }
 
 /// V2 Rolling Weekly Refresh: generates the next 7-day menu using remaining budget,
@@ -161,6 +175,31 @@ pub fn refresh_week_plan(
     } else {
         None
     };
+
+    // Shift day numbers & trip labels to reflect Week N inside the 15-30 day plan
+    for d in &mut resp.days {
+        d.day += start_day_offset;
+        for m in &mut d.meals {
+            m.day += start_day_offset;
+            m.meal_key = meal_key(m.day, m.meal_slot);
+        }
+    }
+    let trips_len = resp.trips.len();
+    for (idx, t) in resp.trips.iter_mut().enumerate() {
+        t.start_day += start_day_offset;
+        t.end_day += start_day_offset;
+        t.label = if trips_len == 1 {
+            format!("Week {} · Days {}–{}", week_num, t.start_day, t.end_day)
+        } else {
+            format!(
+                "Week {} Trip {} · Days {}–{}",
+                week_num,
+                idx + 1,
+                t.start_day,
+                t.end_day
+            )
+        };
+    }
 
     resp.rolling_summary = Some(RollingWeekSummaryDto {
         is_rolling_plan: true,
@@ -225,25 +264,53 @@ pub fn swap_plan(
         }
     }
 
-    // Ensure target slot stays unlocked even if it wasn't in current_plan_meals
+    // Ensure target slot stays unlocked; if target is a Batch 2x Dinner paired with
+    // next-day Lunch leftover (not explicitly user-locked), unlock both so swapping
+    // replaces the dish across the pair cleanly.
     if let (Some(d), Some(s)) = (swap_req.swap_target.day, swap_req.swap_target.meal_slot) {
+        let orig_recipe = swap_req
+            .current_plan_meals
+            .iter()
+            .find(|m| m.day == d && m.meal_slot == s)
+            .map(|m| m.recipe_id);
+
         locked_map.remove(&(d, s));
         excluded_for_slot
             .entry((d, s))
             .or_default()
             .extend(swap_req.excluded_recipe_ids.iter().copied());
+
+        if s == MealSlot::Dinner {
+            if let Some(orig_rid) = orig_recipe {
+                let next_lunch_key = meal_key(d + 1, MealSlot::Lunch);
+                let paired_next_lunch = swap_req.current_plan_meals.iter().any(|m| {
+                    m.day == d + 1 && m.meal_slot == MealSlot::Lunch && m.recipe_id == orig_rid
+                });
+                if paired_next_lunch && !locked_keys.contains(&next_lunch_key) {
+                    locked_map.remove(&(d + 1, MealSlot::Lunch));
+                    let next_ex = excluded_for_slot
+                        .entry((d + 1, MealSlot::Lunch))
+                        .or_default();
+                    next_ex.insert(orig_rid);
+                    next_ex.extend(swap_req.excluded_recipe_ids.iter().copied());
+                }
+            }
+        }
     }
 
     // Keep constraints aligned
     req.locked_meals = locked_map.values().cloned().collect();
 
-    run_pipeline(
+    let mut resp = run_pipeline(
         catalog,
         &req,
         &price_overrides,
         &locked_map,
+        &locked_keys,
         &excluded_for_slot,
-    )
+    )?;
+    attach_rolling_summary_if_needed(&mut resp, &req);
+    Ok(resp)
 }
 
 fn resolve_plan_month(req: &GeneratePlanRequest) -> i32 {
@@ -257,6 +324,7 @@ fn run_pipeline(
     req: &GeneratePlanRequest,
     price_overrides: &BTreeMap<Uuid, i32>,
     locked_map: &BTreeMap<(i32, MealSlot), LockedMealDto>,
+    user_locked_keys: &BTreeSet<String>,
     excluded_for_slot: &BTreeMap<(i32, MealSlot), BTreeSet<Uuid>>,
 ) -> Result<PlanResponse, ApiError> {
     let has_fridge = req.appliances.contains(&Appliance::Fridge);
@@ -272,8 +340,25 @@ fn run_pipeline(
         ));
     }
 
+    let required_slots = slots_for_meals_per_day(req.meals_per_day);
+    let missing_slot = required_slots.iter().find(|&&slot| {
+        !filter_res.eligible_recipe_ids.iter().any(|id| {
+            catalog
+                .recipes
+                .get(id)
+                .map(|r| r.meal_slot == slot)
+                .unwrap_or(false)
+        })
+    });
+    if let Some(slot) = missing_slot {
+        return Err(ApiError::BadRequest(format!(
+            "No recipes matched the {:?} slot with your current cooking appliances, diet, or prep-time filters. Enable at least one cooking appliance or relax constraints.",
+            slot
+        )));
+    }
+
     let mut all_meals: Vec<MealAssignment> = Vec::new();
-    let mut prior_recent: BTreeSet<Uuid> = BTreeSet::new();
+    let mut plan_usage_counts: BTreeMap<Uuid, usize> = BTreeMap::new();
 
     for w in &windows {
         let selected = select_window_meals(
@@ -282,12 +367,20 @@ fn run_pipeline(
             catalog,
             req,
             locked_map,
+            user_locked_keys,
             excluded_for_slot,
-            &mut prior_recent,
+            &mut plan_usage_counts,
             plan_month,
         );
         let sequenced = sequence_window_spoilage_first(w, selected, catalog, has_fridge);
         all_meals.extend(sequenced);
+    }
+
+    if all_meals.is_empty() {
+        return Err(ApiError::BadRequest(
+            "Unable to schedule meals with the selected constraints. Please select at least one cooking appliance."
+                .to_string(),
+        ));
     }
 
     let (agg, reality) = optimize_for_budget(
@@ -297,6 +390,7 @@ fn run_pipeline(
         catalog,
         req,
         price_overrides,
+        excluded_for_slot,
         plan_month,
     );
 
@@ -833,7 +927,9 @@ mod tests {
 
         assert!(filter::is_batch_safe(chicken_rec, &cat, true));
         assert!(!filter::is_batch_safe(chicken_rec, &cat, false));
-        assert!(filter::is_batch_safe(potato_dal, &cat, false));
+        // Cooked overnight leftovers require a fridge even for shelf-stable raw ingredients
+        assert!(!filter::is_batch_safe(potato_dal, &cat, false));
+        assert!(filter::is_batch_safe(potato_dal, &cat, true));
     }
 
     #[test]
@@ -991,7 +1087,20 @@ mod tests {
         )
         .unwrap();
         assert_eq!(refreshed.days.len(), 7);
+        assert_eq!(refreshed.days[0].day, 8);
         assert_eq!(refreshed.rolling_summary.unwrap().active_week_number, 2);
+    }
+
+    #[test]
+    fn test_no_cooking_appliances_returns_bad_request() {
+        let cat = sample_catalog();
+        let mut req = base_request(7, false);
+        req.appliances = vec![];
+        let err = solve_plan(&cat, &req).unwrap_err();
+        match err {
+            ApiError::BadRequest(msg) => assert!(!msg.is_empty()),
+            other => panic!("expected BadRequest, got {other:?}"),
+        }
     }
 
     #[test]

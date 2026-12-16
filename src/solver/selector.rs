@@ -34,12 +34,15 @@ pub fn meal_key(day: i32, slot: MealSlot) -> String {
     format!("d{day}_{slot_str}")
 }
 
+#[allow(clippy::too_many_arguments)]
 pub fn score_recipe(
     recipe: &CatalogRecipe,
     catalog: &CatalogSnapshot,
     goal: MacroGoal,
     window_ingredients: &BTreeSet<Uuid>,
-    recent_recipes: &BTreeSet<Uuid>,
+    usage_count: usize,
+    is_yesterday_same_slot: bool,
+    is_today_used: bool,
     pantry_ids: &BTreeSet<Uuid>,
     carryover_ids: &BTreeSet<Uuid>,
     plan_month: i32,
@@ -86,11 +89,20 @@ pub fn score_recipe(
         (shared as f64 / non_pantry.len() as f64) * 28.0
     };
 
-    let repeat_penalty = if recent_recipes.contains(&recipe.id) {
-        -45.0
+    // Progressive frequency & consecutive-day anti-repetition penalty so multi-week
+    // plans rotate naturally across all regional dishes instead of repeating 1-2 meals.
+    let repeat_penalty = if is_today_used {
+        -220.0
+    } else if is_yesterday_same_slot {
+        -160.0
     } else {
         0.0
-    };
+    } - (usage_count as f64) * 65.0
+        - if usage_count >= 2 {
+            ((usage_count - 1) as f64) * 90.0
+        } else {
+            0.0
+        };
 
     // Clear My Fridge: strongly prioritize recipes consuming leftover fridge inventory
     let carryover_hits = recipe
@@ -125,8 +137,9 @@ pub fn select_window_meals(
     catalog: &CatalogSnapshot,
     req: &GeneratePlanRequest,
     locked_map: &BTreeMap<(i32, MealSlot), LockedMealDto>,
+    user_locked_keys: &BTreeSet<String>,
     excluded_for_slot: &BTreeMap<(i32, MealSlot), BTreeSet<Uuid>>,
-    prior_recent: &mut BTreeSet<Uuid>,
+    plan_usage_counts: &mut BTreeMap<Uuid, usize>,
     plan_month: i32,
 ) -> Vec<MealAssignment> {
     let slots = slots_for_meals_per_day(req.meals_per_day);
@@ -141,8 +154,9 @@ pub fn select_window_meals(
 
     let mut assignments: BTreeMap<(i32, MealSlot), MealAssignment> = BTreeMap::new();
     let mut window_ingredients: BTreeSet<Uuid> = BTreeSet::new();
+    let mut prev_day_slot_recipe: BTreeMap<MealSlot, Uuid> = BTreeMap::new();
 
-    // 1. Pre-pin locked meals inside this window
+    // 1. Pre-pin preserved/locked meals inside this window
     for day in window.start_day..=window.end_day {
         for &slot in &slots {
             if let Some(locked) = locked_map.get(&(day, slot)) {
@@ -150,6 +164,8 @@ pub fn select_window_meals(
                     for line in &rec.ingredients {
                         window_ingredients.insert(line.ingredient_id);
                     }
+                    *plan_usage_counts.entry(rec.id).or_insert(0) += 1;
+                    let key = meal_key(day, slot);
                     assignments.insert(
                         (day, slot),
                         MealAssignment {
@@ -160,7 +176,7 @@ pub fn select_window_meals(
                             servings: req.people,
                             is_batch_cooked: false,
                             is_batch_leftover: false,
-                            is_locked: true,
+                            is_locked: user_locked_keys.contains(&key),
                         },
                     );
                 }
@@ -169,6 +185,33 @@ pub fn select_window_meals(
     }
 
     let has_lunch_and_dinner = slots.contains(&MealSlot::Lunch) && slots.contains(&MealSlot::Dinner);
+
+    // Preserve batch pairing on pre-pinned (Dinner, next-day Lunch) pairs with matching recipe
+    if req.cook_once_eat_twice && has_fridge && has_lunch_and_dinner {
+        for day in window.start_day..window.end_day {
+            let pair_ids = match (
+                assignments.get(&(day, MealSlot::Dinner)),
+                assignments.get(&(day + 1, MealSlot::Lunch)),
+            ) {
+                (Some(d), Some(l)) if d.recipe_id == l.recipe_id => Some(d.recipe_id),
+                _ => None,
+            };
+            if let Some(rid) = pair_ids {
+                if let Some(rec) = catalog.recipes.get(&rid) {
+                    if is_batch_safe(rec, catalog, has_fridge) {
+                        if let Some(d) = assignments.get_mut(&(day, MealSlot::Dinner)) {
+                            d.servings = req.people * 2;
+                            d.is_batch_cooked = true;
+                        }
+                        if let Some(l) = assignments.get_mut(&(day + 1, MealSlot::Lunch)) {
+                            l.servings = req.people;
+                            l.is_batch_leftover = true;
+                        }
+                    }
+                }
+            }
+        }
+    }
 
     // 2. Fill remaining slots deterministically day-by-day
     for day in window.start_day..=window.end_day {
@@ -180,11 +223,13 @@ pub fn select_window_meals(
         }
 
         for &slot in &slots {
-            if assignments.contains_key(&(day, slot)) {
+            if let Some(existing) = assignments.get(&(day, slot)) {
+                prev_day_slot_recipe.insert(slot, existing.recipe_id);
                 continue;
             }
 
             let can_batch_pair = req.cook_once_eat_twice
+                && has_fridge
                 && has_lunch_and_dinner
                 && slot == MealSlot::Dinner
                 && day < window.end_day
@@ -203,12 +248,24 @@ pub fn select_window_meals(
                 .collect();
 
             if candidates.is_empty() {
-                // Relax slot_excludes if user cycled through every dish
+                // Relax slot_excludes only if every single dish for this slot was cycled
                 candidates = eligible_ids
                     .iter()
                     .filter_map(|id| catalog.recipes.get(id))
                     .filter(|r| r.meal_slot == slot)
                     .collect();
+            }
+
+            // Prefer avoiding consecutive-day repeats for the same meal slot when alternatives exist
+            if let Some(&prev_id) = prev_day_slot_recipe.get(&slot) {
+                let non_consecutive: Vec<&CatalogRecipe> = candidates
+                    .iter()
+                    .copied()
+                    .filter(|r| r.id != prev_id)
+                    .collect();
+                if !non_consecutive.is_empty() {
+                    candidates = non_consecutive;
+                }
             }
 
             // Prefer batch-safe recipes when pairing dinner -> next-day lunch
@@ -223,11 +280,32 @@ pub fn select_window_meals(
                 }
             }
 
+            let yesterday_same = prev_day_slot_recipe.get(&slot).copied();
             let best = candidates.into_iter().max_by(|a, b| {
-                let mut recent_a = prior_recent.clone();
-                recent_a.extend(today_used.iter().copied());
-                let sa = score_recipe(a, catalog, req.goal, &window_ingredients, &recent_a, &pantry_ids, &carryover_ids, plan_month);
-                let sb = score_recipe(b, catalog, req.goal, &window_ingredients, &recent_a, &pantry_ids, &carryover_ids, plan_month);
+                let sa = score_recipe(
+                    a,
+                    catalog,
+                    req.goal,
+                    &window_ingredients,
+                    *plan_usage_counts.get(&a.id).unwrap_or(&0),
+                    yesterday_same == Some(a.id),
+                    today_used.contains(&a.id),
+                    &pantry_ids,
+                    &carryover_ids,
+                    plan_month,
+                );
+                let sb = score_recipe(
+                    b,
+                    catalog,
+                    req.goal,
+                    &window_ingredients,
+                    *plan_usage_counts.get(&b.id).unwrap_or(&0),
+                    yesterday_same == Some(b.id),
+                    today_used.contains(&b.id),
+                    &pantry_ids,
+                    &carryover_ids,
+                    plan_month,
+                );
                 sa.total_cmp(&sb).then_with(|| b.id.cmp(&a.id))
             });
 
@@ -236,7 +314,8 @@ pub fn select_window_meals(
                     window_ingredients.insert(line.ingredient_id);
                 }
                 today_used.insert(chosen.id);
-                prior_recent.insert(chosen.id);
+                *plan_usage_counts.entry(chosen.id).or_insert(0) += 1;
+                prev_day_slot_recipe.insert(slot, chosen.id);
 
                 let batch_paired = can_batch_pair && is_batch_safe(chosen, catalog, has_fridge);
                 assignments.insert(
@@ -267,18 +346,6 @@ pub fn select_window_meals(
                             is_locked: false,
                         },
                     );
-                }
-            }
-        }
-
-        // Keep recent window sliding (~2 days)
-        if day > window.start_day + 1 {
-            prior_recent.clear();
-            for prev_day in (day - 1)..=day {
-                for &slot in &slots {
-                    if let Some(m) = assignments.get(&(prev_day, slot)) {
-                        prior_recent.insert(m.recipe_id);
-                    }
                 }
             }
         }

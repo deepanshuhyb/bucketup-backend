@@ -4,8 +4,8 @@
 - **Stack:** Rust, Axum, Tokio, SQLx, PostgreSQL, Serde, ts-rs
 - **Companion Repo:** https://github.com/deepanshuhyb/bucketup-web
 - **Current Milestone:** M5
-- **Latest Iteration:** IT-007
-- **Last Updated:** 2026-12-17 00:57
+- **Latest Iteration:** IT-008
+- **Last Updated:** 2026-12-17 01:41
 
 ---
 
@@ -46,6 +46,12 @@
 ## Iteration Log
 
 <!-- ITERATION_LOG_START -->
+### [IT-008] 2026-12-17 01:41 · `major` · `M5` — Fix solver meal variety, batch swaps, no-fridge safety, 0-appliance guard, and rolling week state
+- **Summary:** Fixed overnight Cook Once Eat Twice safety to require a refrigerator and corrected non-fridge spoilage messages, rejected 0-appliance empty meal slots with 400 BadRequest, added progressive whole-plan anti-repetition scoring in selector.rs and budget.rs, fixed Batch 2x dinner swaps and user_locked_keys flags, preserved rolling_summary across swaps/Run It Back, and offset Week 2+ days/trip labels in refresh_week_plan.
+- **Files:** `src/solver/filter.rs`, `src/solver/spoilage.rs`, `src/solver/budget.rs`, `src/solver/selector.rs`, `src/solver/mod.rs`
+- **Cross-Repo Impact:** Direct fix for bucketup-web Meal Plan, Grocery Checklist, SetupWizard Step 4, and Rolling Week banner flows.
+- **Verification:** cargo test --no-fail-fast (52 lib + 1 price_sync = 53 passed); live 30d Tamil Nadu plan + Batch swap verification (25 unique dishes across 90 meals, rolling_summary preserved)
+
 ### [IT-007] 2026-12-17 00:57 · `major` · `M5` — Add seasonal produce solver boost, catalog cache, and 9-region IN/US/EU seeds
 - **Summary:** Added plan_month seasonal produce scoring (+12.0 per in-season ingredient) and is_in_season/is_seasonal_highlight DTO fields, a 5-minute TTL RwLock CatalogCache in AppState, and 6 new regional seed datasets (in_mh, in_ka, us_west, eu_de, eu_fr, eu_it) expanding the catalog to 9 active regions.
 - **Files:** `src/dto/mod.rs`, `src/solver/types.rs`, `src/solver/selector.rs`, `src/solver/aggregator.rs`, `src/solver/budget.rs`, `src/solver/mod.rs`, `src/routes/mod.rs`, `src/main.rs`, `db/seed/regions.json`, `db/seed/regions/in_mh/`, `db/seed/regions/in_ka/`, `db/seed/regions/us_west/`, `db/seed/regions/eu_de/`, `db/seed/regions/eu_fr/`, `db/seed/regions/eu_it/`
