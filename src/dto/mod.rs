@@ -146,6 +146,14 @@ pub struct PantryStaplesResponse {
 #[derive(Debug, Clone, Serialize, Deserialize, TS)]
 #[serde(rename_all = "snake_case")]
 #[ts(export)]
+pub struct RegionalIngredientsResponse {
+    pub region_id: Uuid,
+    pub ingredients: Vec<PantryStapleDto>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, TS)]
+#[serde(rename_all = "snake_case")]
+#[ts(export)]
 pub struct PriceOverrideDto {
     pub store_pack_id: Uuid,
     pub price_minor_units: i32,

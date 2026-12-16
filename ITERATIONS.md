@@ -3,9 +3,9 @@
 - **Role:** backend
 - **Stack:** Rust, Axum, Tokio, SQLx, PostgreSQL, Serde, ts-rs
 - **Companion Repo:** https://github.com/deepanshuhyb/bucketup-web
-- **Current Milestone:** M1
-- **Latest Iteration:** IT-003
-- **Last Updated:** 2026-12-17 00:35
+- **Current Milestone:** M2
+- **Latest Iteration:** IT-004
+- **Last Updated:** 2026-12-17 00:42
 
 ---
 
@@ -24,6 +24,7 @@
 - `GET /api/v1/health` — liveness + PostgreSQL ping
 - `GET /api/v1/regions` — active regions & nested stores
 - `GET /api/v1/pantry-staples?region_id=...` — regional pantry staples
+- `GET /api/v1/ingredients?region_id=...` — all regional ingredients for blacklist search
 - `POST /api/v1/plan/generate` — deterministic meal + trip-split grocery solver (<20ms)
 - `POST /api/v1/plan/swap` — locked-meal preserving 1-tap dish/ingredient swap (<10ms)
 <!-- SNAPSHOT_CONTRACTS_END -->
@@ -42,6 +43,12 @@
 ## Iteration Log
 
 <!-- ITERATION_LOG_START -->
+### [IT-004] 2026-12-17 00:42 · `minor` · `M2` — Add GET /api/v1/ingredients endpoint for frontend blacklist search
+- **Summary:** Added list_regional_ingredients query, RegionalIngredientsResponse DTO with ts-rs export, and GET /api/v1/ingredients route so the Setup Wizard Never-Suggest search queries real regional catalog items.
+- **Files:** `src/db/mod.rs`, `src/dto/mod.rs`, `src/routes/mod.rs`, `bindings/RegionalIngredientsResponse.ts`
+- **Cross-Repo Impact:** Synced RegionalIngredientsResponse.ts to bucketup-web/src/types/generated/.
+- **Verification:** cargo test --no-fail-fast (44 passed), cargo build --release (succeeded)
+
 ### [IT-003] 2026-12-17 00:35 · `major` · `M1` — Implement 7-stage deterministic Rust planning engine and live /plan/generate + /plan/swap APIs
 - **Summary:** Built RegionCatalogSnapshot loader and pure-Rust deterministic solver modules (chunking, hard filtering, overlap scoring, spoilage-first sequencing, bulk rollover, min-cost pack DP, budget optimization + Reality Check), wired both POST endpoints, and verified 43 unit/binding tests plus live 30-day integration benchmarks (<20ms).
 - **Files:** `src/db/mod.rs`, `src/dto/mod.rs`, `src/lib.rs`, `src/routes/mod.rs`, `src/solver/mod.rs`, `src/solver/types.rs`, `src/solver/chunker.rs`, `src/solver/filter.rs`, `src/solver/selector.rs`, `src/solver/spoilage.rs`, `src/solver/aggregator.rs`, `src/solver/packer.rs`, `src/solver/budget.rs`

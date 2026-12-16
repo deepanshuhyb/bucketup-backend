@@ -52,6 +52,44 @@ pub async fn region_exists(pool: &PgPool, region_id: Uuid) -> Result<bool, sqlx:
     Ok(row)
 }
 
+pub async fn list_regional_ingredients(
+    pool: &PgPool,
+    region_id: Uuid,
+) -> Result<Vec<IngredientRow>, sqlx::Error> {
+    sqlx::query_as::<_, IngredientRow>(
+        r#"
+        SELECT DISTINCT
+            i.id,
+            i.slug,
+            i.canonical_name,
+            i.category,
+            i.base_unit,
+            i.kcal_per_100,
+            i.protein_per_100,
+            i.carbs_per_100,
+            i.fat_per_100,
+            i.is_pantry_staple,
+            i.allergen_tags,
+            i.diet_tags,
+            i.peak_seasons,
+            i.storage_type,
+            i.shelf_life_ambient_days,
+            i.shelf_life_fridge_days,
+            i.shelf_life_freezer_days,
+            i.is_freezable
+        FROM ingredients i
+        INNER JOIN store_packs sp ON sp.ingredient_id = i.id
+        INNER JOIN stores s ON s.id = sp.store_id
+        WHERE s.region_id = $1
+          AND s.is_active = true
+        ORDER BY i.canonical_name ASC
+        "#,
+    )
+    .bind(region_id)
+    .fetch_all(pool)
+    .await
+}
+
 pub async fn list_regional_pantry_staples(
     pool: &PgPool,
     region_id: Uuid,

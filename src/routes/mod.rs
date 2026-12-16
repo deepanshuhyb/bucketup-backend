@@ -13,8 +13,8 @@ use crate::{
     db,
     dto::{
         BaseUnit, DisplayUnitSystem, GeneratePlanRequest, HealthResponse, IngredientCategory,
-        PantryStapleDto, PantryStaplesResponse, PlanResponse, RegionDto, RegionsResponse, StoreDto,
-        SwapPlanRequest,
+        PantryStapleDto, PantryStaplesResponse, PlanResponse, RegionDto, RegionalIngredientsResponse,
+        RegionsResponse, StoreDto, SwapPlanRequest,
     },
     error::ApiError,
     solver::{self, types::CatalogSnapshot},
@@ -35,6 +35,7 @@ pub fn build_router(state: AppState) -> Router {
         .route("/api/v1/health", get(health))
         .route("/api/v1/regions", get(get_regions))
         .route("/api/v1/pantry-staples", get(get_pantry_staples))
+        .route("/api/v1/ingredients", get(get_regional_ingredients))
         .route("/api/v1/plan/generate", post(generate_plan))
         .route("/api/v1/plan/swap", post(swap_plan))
         .with_state(state)
@@ -113,6 +114,35 @@ async fn get_pantry_staples(
     Ok(Json(PantryStaplesResponse {
         region_id: query.region_id,
         staples,
+    }))
+}
+
+async fn get_regional_ingredients(
+    State(state): State<AppState>,
+    Query(query): Query<PantryQuery>,
+) -> Result<Json<RegionalIngredientsResponse>, ApiError> {
+    if !db::region_exists(&state.pool, query.region_id).await? {
+        return Err(ApiError::NotFound(format!(
+            "Active region {} not found",
+            query.region_id
+        )));
+    }
+
+    let rows = db::list_regional_ingredients(&state.pool, query.region_id).await?;
+    let ingredients = rows
+        .into_iter()
+        .map(|row| PantryStapleDto {
+            ingredient_id: row.id,
+            slug: row.slug,
+            canonical_name: row.canonical_name,
+            category: parse_category(&row.category),
+            base_unit: parse_base_unit(&row.base_unit),
+        })
+        .collect();
+
+    Ok(Json(RegionalIngredientsResponse {
+        region_id: query.region_id,
+        ingredients,
     }))
 }
 

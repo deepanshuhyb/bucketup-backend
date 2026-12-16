@@ -22,6 +22,7 @@ export * from './RecipeDetailDto';
 export * from './RecipeIngredientLineDto';
 export * from './RecipeStepDto';
 export * from './RegionDto';
+export * from './RegionalIngredientsResponse';
 export * from './RegionsResponse';
 export * from './SelectedPackDto';
 export * from './ShoppingTripDto';
